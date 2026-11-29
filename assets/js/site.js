@@ -71,7 +71,10 @@
 
     var links = [{ href: "shop.html", label: "Shop all", key: "shop" }]
       .concat(cats.map(function (c) { return { href: "shop.html#" + catSlug(c), label: c, key: "cat-" + catSlug(c) }; }))
-      .concat([{ href: "about.html", label: "About", key: "about" }]);
+      .concat([
+        { href: "/archive.html", label: "Archive", key: "archive" },
+        { href: "about.html", label: "About", key: "about" }
+      ]);
 
     function navItems() {
       return links.map(function (l) {
@@ -342,6 +345,7 @@
           '<h1 class="h1">' + esc(p.name) + "</h1>" +
           '<p class="price">' + money(p.price) + "<small>Free shipping</small></p>" +
           '<p class="lede">' + esc(p.blurb) + "</p>" +
+          (p.storyLink ? '<p><a class="text-link" href="' + esc(p.storyLink) + '">The record of this symbol</a></p>' : "") +
           '<form id="buy-form" novalidate>' +
             '<fieldset class="sizes"><legend>Size <span id="size-chosen"></span></legend><div class="size-row">' +
               p.sizes.map(function (s, i) {
