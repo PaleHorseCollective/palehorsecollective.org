@@ -8,13 +8,19 @@ Keep this list current. Remove a line when its PR is merged or closed.
 
 | What | Who | PR | Status |
 |---|---|---|---|
-| Stop duplicate Printful orders and email when an order fails | Grokbot, then Claude | #4 | Ready. Resend is set up and `ALERT_EMAIL_API_KEY` is in Netlify. Waiting on Justin's go |
-| Remove "Edition of 500", "Never reprinted", "Outer Court", "File 001" from archive pages | Not started | | Next after #4 |
+| Remove the retired file and edition wording from the archive story pages | Grokbot | opening | In review. Waiting on Justin's go. Do not merge |
 | robots.txt, sitemap, link-preview tags, 13px labels to 14px, faded text, archive text under 18px | Not started | | After the wording fix |
 
 ## Log
 
 Newest at the top. One entry per piece of work: date, who, what changed, what's left.
+
+### 2026-11-29 · Grokbot
+- Archive story pages no longer use the retired file, edition, court, or archivist wording. Each page now ends with a shop strip: product name and price from products.json (AU$59), printed to order via Printful, and a Buy now link to that product.
+- Removed the unused Fund styles from doctrine.html. Doctrine wording is unchanged.
+- Left alone: archive.json still has FILE 001 and FILE 002, and the archive index still shows them. doctrine.html still says OUTER COURT ACCESS in the mobile menu, and "outer court" in the Sutton paragraph.
+- PR #4 is already merged. The open-work row for it was stale, so it is off this list.
+- Not merged. Justin checks the preview first.
 
 ### 2026-11-29 · Claude
 - Set up Resend for order alerts. Account: palehorsecollective@proton.me. Domain `send.palehorsecollective.org` verified (Tokyo region). Cloudflare DNS now has a DKIM TXT, two `DNS only` CNAMEs (`rsend.send`, `send.send`) and `_dmarc` TXT `v=DMARC1; p=none;`. Don't edit or delete these.
