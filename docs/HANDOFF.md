@@ -8,13 +8,18 @@ Keep this list current. Remove a line when its PR is merged or closed.
 
 | What | Who | PR | Status |
 |---|---|---|---|
-| Stop duplicate Printful orders and email when an order fails | Grokbot, then Claude | #4 | Waiting on Justin's go. Email only works once `ALERT_EMAIL_API_KEY` is set in Netlify (see docs/ORDER-ALERTS.md) |
+| Stop duplicate Printful orders and email when an order fails | Grokbot, then Claude | #4 | Ready. Resend is set up and `ALERT_EMAIL_API_KEY` is in Netlify. Waiting on Justin's go |
 | Remove "Edition of 500", "Never reprinted", "Outer Court", "File 001" from archive pages | Not started | | Next after #4 |
 | robots.txt, sitemap, link-preview tags, 13px labels to 14px, faded text, archive text under 18px | Not started | | After the wording fix |
 
 ## Log
 
 Newest at the top. One entry per piece of work: date, who, what changed, what's left.
+
+### 2026-11-29 · Claude
+- Set up Resend for order alerts. Account: palehorsecollective@proton.me. Domain `send.palehorsecollective.org` verified (Tokyo region). Cloudflare DNS now has a DKIM TXT, two `DNS only` CNAMEs (`rsend.send`, `send.send`) and `_dmarc` TXT `v=DMARC1; p=none;`. Don't edit or delete these.
+- Resend key "PHC site order alerts (send domain)": sending access, limited to that domain. Stored in Netlify as `ALERT_EMAIL_API_KEY` (Production and Deploy Previews). Never put it in the repo or chat.
+- PR #4: alerts now come from `Pale Horse Collective <orders@send.palehorsecollective.org>`. 23 of 23 tests pass.
 
 ### 2026-11-28 · Claude
 - Added this file and `AGENTS.md`.
