@@ -27,12 +27,9 @@ The key lives only in Netlify. It is not in the code. If it is missing, the site
    - Include production. Also include deploy previews if you want these emails from preview links.
 4. Redeploy the site. A new variable is not visible to functions that are already running.
 
-Leave the sender as the default for now. That default is Resend's shared test address, `onboarding@resend.dev`. Resend only delivers mail from that address to the inbox on the Resend account. That is why the account has to be palehorsecollective@proton.me.
+Alerts are sent from `Pale Horse Collective <orders@send.palehorsecollective.org>`. The subdomain `send.palehorsecollective.org` is set up in Resend (Tokyo region), with its DNS records in Cloudflare: a DKIM TXT record, two `DNS only` CNAMEs for sending, and a report-only DMARC record on the main domain. Nothing receives mail at that address. If the domain ever shows as not verified in Resend, alerts will fail to send, so check there first.
 
-Later, if you want the mail to come from your own domain:
-
-1. In Resend, add palehorsecollective.org and enter the DNS records they show you, at the place that hosts the domain's DNS.
-2. Add a second Netlify variable, `ALERT_EMAIL_FROM`, set to `Pale Horse Collective <orders@palehorsecollective.org>` (or any address on that verified domain).
+To use a different sender, set a Netlify variable `ALERT_EMAIL_FROM` to any address on a domain verified in Resend.
 
 ## Keys that were already there
 

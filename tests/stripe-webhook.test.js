@@ -312,7 +312,7 @@ test('alert email includes the session, product, size, customer and error', asyn
   assert.match(seen.calls[0].body.text, /buyer@example.com/);
   assert.match(seen.calls[0].body.text, /bad postcode/);
   assert.match(seen.calls[0].body.subject, /The Capstone Tee/);
-  assert.equal(seen.calls[0].body.from, 'Pale Horse Collective <onboarding@resend.dev>');
+  assert.equal(seen.calls[0].body.from, 'Pale Horse Collective <orders@send.palehorsecollective.org>');
 });
 
 test('a missing alert key logs and does not call the email service', async () => {

@@ -45,7 +45,7 @@ That email needs one new Netlify environment variable. The key is not stored in 
 | Variable | Required | What it is |
 |---|---|---|
 | `ALERT_EMAIL_API_KEY` | To send the email | API key from a free [Resend](https://resend.com) account created with palehorsecollective@proton.me |
-| `ALERT_EMAIL_FROM` | No | Sender address, after you verify a domain in Resend. Leave this unset until then |
+| `ALERT_EMAIL_FROM` | No | Overrides the sender. Default is `orders@send.palehorsecollective.org`, verified in Resend |
 
 Setup steps are in [docs/ORDER-ALERTS.md](docs/ORDER-ALERTS.md).
 

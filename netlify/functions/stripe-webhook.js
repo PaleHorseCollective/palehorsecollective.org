@@ -18,7 +18,8 @@ const stripe = require('stripe')(process.env.STRIPE_SECRET_KEY);
 const catalogue = require('../../products.json');
 
 const ALERT_TO = 'palehorsecollective@proton.me';
-const DEFAULT_ALERT_FROM = 'Pale Horse Collective <onboarding@resend.dev>';
+// send.palehorsecollective.org is verified in Resend (Tokyo region).
+const DEFAULT_ALERT_FROM = 'Pale Horse Collective <orders@send.palehorsecollective.org>';
 const HOUR_MS = 60 * 60 * 1000;
 // Stripe retries live webhook deliveries for up to 3 days, and does not say
 // which attempt is the last. Email once the event is 60 hours old, while
