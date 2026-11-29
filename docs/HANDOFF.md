@@ -8,7 +8,7 @@ Keep this list current. Remove a line when its PR is merged or closed.
 
 | What | Who | PR | Status |
 |---|---|---|---|
-| Remove the retired file and edition wording from the archive story pages | Grokbot | opening | In review. Waiting on Justin's go. Do not merge |
+| Remove the retired file and edition wording from the archive story pages | Grokbot | #7 | In review. Waiting on Justin's go. Do not merge |
 | robots.txt, sitemap, link-preview tags, 13px labels to 14px, faded text, archive text under 18px | Not started | | After the wording fix |
 
 ## Log
