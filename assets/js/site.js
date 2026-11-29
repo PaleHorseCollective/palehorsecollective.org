@@ -83,7 +83,7 @@
     var newest = list.filter(function (p) { return p.isNew && p.status === "live"; })[0];
     var signal = newest
       ? '<a class="signal header-signal" href="' + productUrl(newest) + '" style="text-decoration:none">New: ' + esc(newest.name) + "</a>"
-      : '<span class="signal header-signal">Signal active</span>';
+      : '<span class="signal header-signal">Printed to order</span>';
 
     var header = document.getElementById("site-header");
     if (header) {
@@ -211,7 +211,7 @@
         .catch(function () {});
       input.value = "";
       note.classList.remove("error"); note.classList.add("ok");
-      note.textContent = "Channel open. You'll hear from us when something new goes up.";
+      note.textContent = "Noted. Word comes when the next symbol is printed.";
     });
   }
 

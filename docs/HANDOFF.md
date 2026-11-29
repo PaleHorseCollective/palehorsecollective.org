@@ -8,12 +8,17 @@ Keep this list current. Remove a line when its PR is merged or closed.
 
 | What | Who | PR | Status |
 |---|---|---|---|
-| Remove the retired file and edition wording from the archive story pages | Grokbot | #7 | In review. Waiting on Justin's go. Do not merge |
+| Retired file wording, archive index, and customer-facing sweep | Grokbot | #7 | In review. Waiting on Justin's go. Do not merge |
 | robots.txt, sitemap, link-preview tags, 13px labels to 14px, faded text, archive text under 18px | Not started | | After the wording fix |
 
 ## Log
 
 Newest at the top. One entry per piece of work: date, who, what changed, what's left.
+
+### 2026-11-29 · Grokbot
+- Archive index no longer shows file badges or a hardcoded entry count. The count comes from the 21 stories in archive.json. The top strip lists the live tees and prices from products.json.
+- Customer-facing pages: dropped the transmission signup line on the home page, the slogan in archive footers, and the old file references in story headers. About and doctrine were not rewritten.
+- Not merged.
 
 ### 2026-11-29 · Grokbot
 - Archive story pages no longer use the retired file, edition, court, or archivist wording. Each page now ends with a shop strip: product name and price from products.json (AU$59), printed to order via Printful, and a Buy now link to that product.

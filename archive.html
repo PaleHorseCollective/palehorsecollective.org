@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Archive — Symbol Decode Library — Pale Horse Collective</title>
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-<meta name="description" content="Every symbol decoded. Every source cited. Every pattern documented. The declassified record of occult symbolism, institutional power, and hidden history. The archive is open.">
-<meta name="keywords" content="symbol decode, occult symbolism, William Cooper, Anthony Sutton, Carroll Quigley, MK-Ultra, Operation Northwoods, all-seeing eye, Freemasonry, Federal Reserve, secret societies, declassified history">
+<meta name="description" content="The symbols, and the garments they were drawn onto. Each story stays in the archive.">
+<meta name="keywords" content="occult symbolism, William Cooper, Anthony Sutton, Carroll Quigley, MK-Ultra, Operation Northwoods, all-seeing eye, Freemasonry, Federal Reserve, secret societies">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -53,7 +53,7 @@
   .nav-links a::after { content: ''; position: absolute; bottom: -3px; left: 0; width: 0; height: 1px; background: var(--bone); transition: width 0.25s ease; }
   .nav-links a:hover { color: var(--bone); }
   .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
-  .nav-signal { font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em; color: var(--green); display: flex; align-items: center; gap: 0.5rem; }
+  .nav-signal { font-family: var(--font-mono); font-size: 0.875rem; letter-spacing: 0.12em; color: var(--green); display: flex; align-items: center; gap: 0.5rem; }
   .nav-signal::before { content: ''; display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--green); animation: pulse 2s infinite; }
   @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.2} }
 
@@ -66,25 +66,24 @@
     display: flex; align-items: center; gap: 2rem;
     backdrop-filter: blur(4px);
   }
-  .strip-label { font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em; color: #e0675c; text-transform: uppercase; opacity: 0.8; }
+  .strip-label { font-family: var(--font-mono); font-size: 0.875rem; letter-spacing: 0.12em; color: #e0675c; text-transform: uppercase; opacity: 1; }
   .strip-files { display: flex; gap: 2rem; flex: 1; }
   .strip-file-link {
-    font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em;
-    color: var(--bone-dim); text-decoration: none; text-transform: uppercase;
+    font-family: var(--font-mono); font-size: 0.875rem; letter-spacing: 0.12em;
+    color: var(--bone); text-decoration: none; text-transform: uppercase;
     display: flex; align-items: center; gap: 0.8rem;
     transition: color 0.2s;
   }
-  .strip-file-link:hover { color: var(--bone); }
-  .strip-file-ref { color: #e0675c; opacity: 0.7; }
-  .strip-file-title { opacity: 0.6; }
-  .strip-file-status { color: var(--green); opacity: 1; font-size: 0.8125rem; letter-spacing: 0.12em; }
-  .strip-acquire {
-    font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em;
+  .strip-file-link:hover { color: var(--gold); }
+  .strip-file-title { opacity: 1; }
+  .strip-file-status { color: var(--bone-dim); opacity: 1; font-size: 0.875rem; letter-spacing: 0.12em; }
+  .strip-shop {
+    font-family: var(--font-mono); font-size: 0.875rem; letter-spacing: 0.12em;
     color: var(--bone); text-transform: uppercase; text-decoration: none;
     border: 1px solid rgba(232,224,208,0.2); padding: 0.3em 0.8em;
     transition: all 0.2s; white-space: nowrap;
   }
-  .strip-acquire:hover { border-color: var(--bone); background: rgba(232,224,208,0.04); }
+  .strip-shop:hover { border-color: var(--bone); background: rgba(232,224,208,0.04); }
 
   /* ─── PAGE HEADER ─── */
   .page-header {
@@ -100,7 +99,7 @@
   .page-header-meta { font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em; color: var(--bone-dim); text-transform: uppercase; opacity: 1; margin-bottom: 1.5rem; display: flex; gap: 2rem; align-items: center; }
   .page-header-meta .sep { opacity: 0.3; }
   .page-title { font-family: var(--font-display); font-size: clamp(3rem, 7vw, 6rem); font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; color: var(--bone); line-height: 1; margin-bottom: 1.5rem; }
-  .page-subtitle { font-family: var(--font-body); font-style: italic; font-size: clamp(0.95rem, 1.5vw, 1.1rem); color: var(--bone-dim); max-width: 560px; line-height: 1.8; margin-bottom: 2.5rem; }
+  .page-subtitle { font-family: var(--font-body); font-style: italic; font-size: 1.125rem; color: var(--bone-dim); max-width: 560px; line-height: 1.8; margin-bottom: 0; }
   .page-doctrine { font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em; color: var(--bone-dim); text-transform: uppercase; opacity: 1; border-left: 1px solid var(--gold); padding-left: 1rem; }
 
   /* ─── CONTROLS BAR ─── */
@@ -197,8 +196,8 @@
 
   .ghost-line {
     font-family: var(--font-body); font-style: italic;
-    font-size: 0.85rem; color: var(--bone-dim); opacity: 1;
-    line-height: 1.6; max-width: 240px;
+    font-size: 1.125rem; color: var(--bone-dim); opacity: 1;
+    line-height: 1.6; max-width: 280px;
   }
 
   .ghost-ref {
@@ -286,12 +285,20 @@
     border: 1px solid rgba(232,224,208,0.08); padding: 0.12em 0.4em;
   }
 
-  .entry-cta {
-    font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em;
-    color: var(--bone-dim); text-transform: uppercase;
-    opacity: 0; transition: opacity 0.2s; white-space: nowrap;
+  .entry-title a { color: inherit; text-decoration: none; }
+  .entry-title a:hover { color: var(--gold); }
+  .entry-tee {
+    font-family: var(--font-mono); font-size: 0.875rem; letter-spacing: 0.08em;
+    color: var(--bone); text-transform: uppercase; text-decoration: none; opacity: 1;
+    display: inline-block; margin-bottom: 1rem;
   }
-  .entry-card.is-live:hover .entry-cta { opacity: 0.6; }
+  .entry-tee:hover { color: var(--gold); }
+  .entry-cta {
+    font-family: var(--font-mono); font-size: 0.875rem; letter-spacing: 0.12em;
+    color: var(--bone); text-transform: uppercase; text-decoration: none;
+    opacity: 1; white-space: nowrap;
+  }
+  .entry-cta:hover { color: var(--gold); }
 
   .entry-pending {
     font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em;
@@ -326,7 +333,7 @@
     border-top: 1px solid rgba(232,224,208,0.06);
     display: flex; align-items: center; justify-content: space-between; gap: 2rem;
   }
-  .archive-note-text { font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em; color: var(--bone-dim); text-transform: uppercase; opacity: 1; max-width: 500px; line-height: 1.8; }
+  .archive-note-text { font-family: var(--font-body); font-style: italic; font-size: 1.125rem; letter-spacing: 0; color: var(--bone-dim); text-transform: none; opacity: 1; max-width: 640px; line-height: 1.7; }
   .archive-note-count { font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em; color: var(--bone-dim); text-transform: uppercase; opacity: 1; text-align: right; white-space: nowrap; }
 
   /* ─── FOOTER ─── */
@@ -371,7 +378,7 @@
   .mn-num { font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em; color: var(--bone-dim); opacity: 1; }
   .mobile-nav-footer { margin-top: 3rem; display: flex; justify-content: space-between; align-items: center; width: 100%; }
   .mobile-nav-footer-text { font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em; color: var(--bone-dim); text-transform: uppercase; opacity: 1; }
-  .mobile-nav-signal { font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em; color: var(--green); opacity: 1; }
+  .mobile-nav-signal { font-family: var(--font-mono); font-size: 0.875rem; letter-spacing: 0.12em; color: var(--green); opacity: 1; }
 
   /* ─── RESPONSIVE ─── */
   @media (max-width: 768px) {
@@ -406,7 +413,7 @@
     <li><a href="/about">About</a></li>
     <li><a href="/archive" class="active">Archive</a></li>
   </ul>
-  <div class="nav-signal">TRANSMISSION ACTIVE</div>
+  <div class="nav-signal">The record is open</div>
   <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Open navigation">
     <span class="bar"></span>
     <span class="bar"></span>
@@ -428,34 +435,21 @@
     <li><a href="/archive.html"><span>Archive</span><span class="mn-num">04</span></a></li>
   </ul>
   <div class="mobile-nav-footer">
-    <span class="mobile-nav-footer-text">Not left. Not right. Awake.</span>
-    <span class="mobile-nav-signal">Signal active</span>
+    <span class="mobile-nav-signal">The record is open</span>
   </div>
 </div>
 
-<!-- ─── ACTIVE FILE STRIP ─── -->
+<!-- ─── GARMENT STRIP ─── -->
 <div id="active-file-strip">
-  <span class="strip-label">// DECLASSIFIED //</span>
+  <span class="strip-label">Printed to order</span>
   <div class="strip-files" id="strip-files-container"></div>
-  <a href="/shop" class="strip-acquire">Shop the range →</a>
+  <a href="/shop" class="strip-shop">Shop</a>
 </div>
 
 <!-- ─── PAGE HEADER ─── -->
 <header class="page-header">
-  <div class="page-header-meta">
-    <span>FILE REF: PHC-ARCH-001</span>
-    <span class="sep">//</span>
-    <span>NODE-03</span>
-    <span class="sep">//</span>
-    <span>THE DECODE LIBRARY</span>
-    <span class="sep">//</span>
-    <span>PUBLIC ACCESS</span>
-  </div>
   <h1 class="page-title">The Archive</h1>
-  <p class="page-subtitle">
-    The record that was not meant to be assembled in one place. Every symbol decoded. Every source cited. Every pattern documented. This is what separates the Collective from merchandise.
-  </p>
-  <div class="page-doctrine">Doctrine 03 — The Symbol Is The Confession</div>
+  <p class="page-subtitle">Symbols that sit in plain sight, and the garments they were drawn onto.</p>
 </header>
 
 <!-- ─── CONTROLS ─── -->
@@ -478,7 +472,6 @@
   <button class="filter-btn" data-filter="connection" onclick="setFilter('connection', this)">The Connection</button>
   <button class="filter-btn" data-filter="receipt" onclick="setFilter('receipt', this)">The Receipt</button>
   <button class="filter-btn" data-filter="symbol" onclick="setFilter('symbol', this)">The Symbol</button>
-  <button class="filter-btn" data-filter="files" onclick="setFilter('files', this)">Files</button>
   <span class="entry-count" id="entry-count"></span>
 </div>
 
@@ -525,9 +518,8 @@
 <!-- ─── ARCHIVE NOTE ─── -->
 <div class="archive-note">
   <div class="archive-note-text" id="archive-note-text">
-    The archive grows with each transmission. Nothing is removed. Every decode published at drop time becomes part of this record permanently. The intellectual lineage of every symbol is documented and public.
+    Each symbol stays in the record, with the garment it was drawn onto.
   </div>
-  <div class="archive-note-count" id="archive-note-count"></div>
 </div>
 
 <!-- ─── FOOTER ─── -->
@@ -539,49 +531,66 @@
     <li><a href="/doctrine.html">Doctrine</a></li>
     <li><a href="/about">About</a></li>
   </ul>
-  <div class="footer-doctrine">Not left. Not right.<br>Awake.</div>
 </footer>
 
 <script>
 // ─── STATE ───
 let allEntries = [];
+let catalogue = [];
 let activeFilter = 'all';
 let searchQuery = '';
+
+function normPath(url) {
+  return String(url || '').replace(/\.html$/, '').replace(/\/$/, '');
+}
+
+function money(n) {
+  return 'AU$' + Number(n).toFixed(0);
+}
+
+function storyHref(url) {
+  const path = normPath(url);
+  return path ? path + '.html' : '';
+}
+
+function teeFor(entry) {
+  const path = normPath(entry.decodeUrl);
+  if (!path) return null;
+  return catalogue.find(p => normPath(p.storyLink) === path) || null;
+}
 
 // ─── LOAD DATA ───
 async function init() {
   try {
-    const res = await fetch('/archive.json');
-    const data = await res.json();
+    const [archRes, prodRes] = await Promise.all([
+      fetch('/archive.json'),
+      fetch('/products.json')
+    ]);
+    const data = await archRes.json();
+    const products = await prodRes.json();
     allEntries = data.entries;
-    renderActiveFileStrip(data.activeFiles, data.meta);
-    renderFileFilters(data.entries);
+    catalogue = (products.products || []).filter(p => p.status !== 'hidden');
+    renderShopStrip(catalogue);
     renderGrid();
     updateCount();
-    updateNote(data.meta);
     initScrollReveal();
   } catch (e) {
     console.error('Archive data failed to load:', e);
   }
 }
 
-// ─── FILE FILTERS ───
-function renderFileFilters(entries) {
-  // No longer needed — single Files filter button handles this
-}
-
-// ─── ACTIVE FILE STRIP ───
-function renderActiveFileStrip(files, meta) {
+// ─── GARMENT STRIP ───
+function renderShopStrip(products) {
   const container = document.getElementById('strip-files-container');
-  if (!files || files.length === 0) {
+  const live = products.filter(p => p.status === 'live');
+  if (!live.length) {
     document.getElementById('active-file-strip').style.display = 'none';
     return;
   }
-  container.innerHTML = files.map(f => `
-    <a href="${f.url}" class="strip-file-link">
-      <span class="strip-file-ref">${f.ref}</span>
-      <span class="strip-file-title">— ${f.title.toUpperCase()}</span>
-      <span class="strip-file-status">// ${f.status.toUpperCase()}</span>
+  container.innerHTML = live.map(p => `
+    <a href="/products/${p.slug}" class="strip-file-link">
+      <span class="strip-file-title">${p.name}</span>
+      <span class="strip-file-status">${money(p.price)}</span>
     </a>
   `).join('');
 }
@@ -593,13 +602,7 @@ function renderGrid() {
 
   const filtered = allEntries.filter(entry => {
     let matchesCat;
-    if (activeFilter === 'all') {
-      matchesCat = true;
-    } else if (activeFilter === 'files') {
-      matchesCat = !!entry.fileRef;
-    } else {
-      matchesCat = entry.category === activeFilter;
-    }
+    matchesCat = activeFilter === 'all' || entry.category === activeFilter;
     const q = searchQuery.toLowerCase();
     const matchesSearch = !q ||
       entry.title.toLowerCase().includes(q) ||
@@ -632,9 +635,8 @@ function renderGrid() {
   const remainder = filtered.length % cols;
   const ghosts = remainder === 0 ? 0 : cols - remainder;
   const ghostCopy = [
-    { label: '// Transmission incoming //', body: 'The archive grows with each decode. New entries are added with every reel transmission.', ref: 'PHC-ARCH-001 // STATUS: GROWING' },
-    { label: '// The record is not complete //', body: 'Nothing in the archive is removed. Every decode published here is permanent.', ref: 'DOCTRINE 03 // THE SYMBOL IS THE CONFESSION' },
-    { label: '// More decodes incoming //', body: 'Each transmission adds to the record. The archive is open. The signal is active.', ref: 'NOT LEFT. NOT RIGHT. AWAKE.' },
+    { label: 'In plain sight', body: 'The same marks, on currency, seals and stone, then on a garment.' },
+    { label: 'The record', body: 'Each symbol stays here, beside the garment it was drawn onto.' },
   ];
   for (let i = 0; i < ghosts; i++) {
     const c = ghostCopy[i % ghostCopy.length];
@@ -645,7 +647,6 @@ function renderGrid() {
       <div class="ghost-text">
         <span class="ghost-label">${c.label}</span>
         <p class="ghost-line">${c.body}</p>
-        <span class="ghost-ref">${c.ref}</span>
       </div>
     `;
     grid.appendChild(g);
@@ -658,42 +659,38 @@ function renderGrid() {
 // ─── BUILD CARD ───
 function buildCard(entry, index) {
   const isLive = (entry.live || entry.scheduled) && entry.decodeUrl;
-  const el = isLive
-    ? document.createElement('a')
-    : document.createElement('div');
-
-  if (isLive) {
-    el.href = entry.decodeUrl;
-  }
-
+  const el = document.createElement(isLive ? 'article' : 'div');
   el.className = `entry-card cat-${entry.category}${isLive ? ' is-live' : ''} reveal`;
   el.style.animationDelay = `${index * 40}ms`;
 
   const catLabels = { connection: 'The Connection', receipt: 'The Receipt', symbol: 'The Symbol' };
-  const fileRefHtml = entry.fileRef
-    ? `<div class="entry-file-badge">${entry.fileRef}</div>`
+  const tee = teeFor(entry);
+  const href = storyHref(entry.decodeUrl);
+  const title = isLive
+    ? `<h2 class="entry-title"><a href="${href}">${entry.title}</a></h2>`
+    : `<h2 class="entry-title">${entry.title}</h2>`;
+  const teeHtml = tee
+    ? `<a class="entry-tee" href="/products/${tee.slug}">${tee.name}, ${money(tee.price)}</a>`
     : '';
+  const cta = isLive
+    ? `<a class="entry-cta" href="${href}">Read the record</a>`
+    : `<span class="entry-pending">Story coming</span>`;
 
   el.innerHTML = `
-    ${fileRefHtml}
     <div class="entry-ref">
       <span>${entry.ref}</span>
       <span class="entry-cat-badge">${catLabels[entry.category] || entry.category}</span>
     </div>
-    <h2 class="entry-title">${entry.title}</h2>
+    ${title}
     <div class="entry-origin">${entry.origin}</div>
     <p class="entry-body">${entry.body}</p>
     <div class="entry-inversion">${entry.inversion}</div>
+    ${teeHtml}
     <div class="entry-footer">
       <div class="entry-tags">
         ${entry.tags.map(t => `<span class="entry-tag">${t}</span>`).join('')}
       </div>
-      ${isLive
-        ? `<span class="entry-cta">Read decode →</span>`
-        : entry.scheduled
-          ? `<span class="entry-pending">Scheduled</span>`
-          : `<span class="entry-pending">Decode incoming</span>`
-      }
+      ${cta}
     </div>
   `;
 
@@ -719,13 +716,6 @@ function updateCount(n) {
   const total = n !== undefined ? n : allEntries.length;
   document.getElementById('entry-count').textContent =
     `${total} ${total === 1 ? 'entry' : 'entries'}`;
-}
-
-// ─── NOTE ───
-function updateNote(meta) {
-  if (!meta) return;
-  document.getElementById('archive-note-count').innerHTML =
-    `ENTRIES: ${meta.totalEntries} // SOURCES: 5<br>LAST UPDATED: ${meta.lastFile}<br>STATUS: GROWING`;
 }
 
 // ─── SCROLL REVEAL ───
