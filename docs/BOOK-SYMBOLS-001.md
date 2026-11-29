@@ -1,0 +1,202 @@
+# PHC BOOK // THE SYMBOLS
+FILE REF: BOOK-SYMBOLS-001
+STARTED: 2026-11-30
+OWNER: Justin (Creative Director). Research: Claude and Grokbot.
+STATUS: Concept and research. Nothing is being made or sold yet.
+
+This is a separate project from the clothing. It sits under Pale Horse Collective but doesn't change anything on the site.
+
+---
+
+## The idea
+
+A book of the symbols themselves. Not PHC designs. The original artwork, as the people who made it drew it, engraved it or painted it.
+
+Every symbol gets a spread:
+
+- **Left page:** the artwork. Full page, as close to the original source as we can get.
+- **Right page:** what it means, from what the record tells us.
+
+That's the whole book. Page after page of that.
+
+Why: Justin has looked for this book for years and never found it. There are plenty of books on the subject, but they're either walls of text, encyclopedias with small clip-art drawings, or written to push a point of view. Nobody has done the simple version: here's the actual artwork, here's what it says.
+
+The angle that makes it ours: every symbol was made by someone. An engraver, a painter, a committee. Often someone else told them what to draw. The artwork is saying something on purpose. The book shows the work and tells you who made it, who asked for it, and what they said it meant.
+
+---
+
+## The right-hand page
+
+Same structure every time, so the book reads like a set:
+
+1. **Name.** What it's called. Other names in small type.
+2. **The artwork shown.** Title, maker, date, where it was published or where it hangs now.
+3. **Who made it.** The artist or engraver, and who commissioned or directed it, if known. If nobody knows, say so.
+4. **What the makers said it meant.** Their own words where they left any (a description, a ritual, a caption, an official record).
+5. **How it's been read since.** Later meanings, including the popular and fringe ones, clearly labelled as later readings and credited to whoever made them.
+6. **Where else you'll see it.** Buildings, money, logos, other artworks.
+7. **Sources.** Short list. Primary first.
+
+Rough length: 250 to 400 words. Plain, calm, no exclamation marks. Same voice as the brand.
+
+---
+
+## Rules
+
+These come straight from the PHC doctrine and they matter even more in a book, because a book can't be quietly edited later.
+
+- **No speculation as fact.** Layer 4 (what the makers said) and layer 5 (how it's been read since) never blur together. If a claim is popular but unproven, it goes in layer 5 with who says it.
+- **Name the real maker.** The book is not built on one hidden group behind everything. Freemasons, alchemists, Rosicrucians, churches, governments and companies all made symbols, often borrowing from each other. Showing who actually made each one is the interesting part. Where a symbol is claimed by a group (13 families, Illuminati and so on), we report the claim and what the record does or doesn't show.
+- **Original artwork only.** No PHC redraws on the art page. If we have to redraw something because no usable original exists, it's marked as a redraw.
+- **Every image must be cleared.** See "Image rights" below. No image goes in without a source and a rights note in the tracker.
+- **Not political.** Same as the brand.
+
+---
+
+## What's already out there (checked 2026-11-30)
+
+The gap is real but narrow. Plenty of books cover the subject. None does the simple spread format with the original artwork across all the traditions.
+
+| Book | What it is | Why it's not this book |
+|---|---|---|
+| *The Secret Teachings of All Ages*, Manly P. Hall (1928), plates by J. Augustus Knapp | The big one. Masonic, Hermetic, Kabbalistic and Rosicrucian symbolism | Huge wall of text. Hall's own theory runs through everything. The art serves the text |
+| *Alchemy & Mysticism: The Hermetic Museum*, Alexander Roob (Taschen, 1997, still in print) | Hundreds of original alchemical, Rosicrucian and Masonic images | Closest to the look. But it's a picture museum with little explanation and no consistent per-symbol format. Readers say it's hard going without background |
+| *Masonic and Occult Symbols Illustrated*, Cathy Burns (1998) | 543 pages of symbols | Written from a Christian critical angle. Not neutral, not about the art |
+| *The Secret Power of Masonic Symbols*, Robert Lomas (2011) | Masonic symbols and tracing boards, written by a Mason | Masonic only |
+| *The Arcana of Freemasonry*, Albert Churchward (Dover) | Masonic symbolism | Masonic only, old theory-heavy text |
+| Adele Nozedar's encyclopedias (*Secret Signs and Symbols* etc.) | Big A to Z of symbols | Simple drawings, not original artworks. Covers everything from road signs to religion |
+| *The Mystery Traditions*, James Wasserman | Illustrated esoteric symbolism | Closer, but written from inside the occult tradition |
+
+Takeaway: our edge is the format (one artwork, one explanation, every time), neutral voice, design quality, and naming the makers. Grokbot: check Taschen's other titles and any 2024 to 2026 releases before we treat this as settled.
+
+---
+
+## Image rights
+
+This is the part that decides whether the book can exist, so it gets sorted early.
+
+- **Old artwork is mostly fine.** Engravings and paintings from before about 1900 are out of copyright almost everywhere.
+- **The scan can be a separate question.** Some institutions (UK ones especially) claim rights over their photos of old works. Prefer sources that label images **Public Domain Mark** or **CC0**, which means they can be used commercially without asking.
+- **Hall and Knapp need care.** *Secret Teachings* (1928) is widely treated as public domain in the US because the copyright wasn't renewed. That doesn't automatically apply in Australia, which works on the creator's death date. Hall died in 1990. Knapp died in 1938, but the plates were made for Hall's book. Don't plan any spread around a Knapp plate until this is checked properly.
+- **Anything modern (logos, building art after about 1950, banknotes)** needs its own check. Australian banknotes and some national symbols have specific reproduction rules.
+- Track every image: source URL, institution, rights label, date checked.
+
+Claude isn't a lawyer. Before printing, a quick check with someone who knows Australian copyright is worth it.
+
+---
+
+## Where the artwork lives
+
+Good starting sources, with rights as labelled by the source:
+
+| Source | What's there | Rights |
+|---|---|---|
+| Science History Institute digital collections (digital.sciencehistory.org) | *Atalanta Fugiens* (1618), all 50 emblems, full-size downloads | Public Domain Mark |
+| Wellcome Collection (wellcomecollection.org) | Alchemy, Rosicrucian plates, medical and occult prints. Has *Atalanta Fugiens* and Altona Rosicrucian plates | Many items Public Domain Mark. Check each |
+| Public Domain Image Archive (pdimagearchive.org) | Curated alchemy and occult images with rights notes per image | Rights labelled per image |
+| Internet Archive, Manly P. Hall collection of alchemical manuscripts (1500 to 1825) | Hand-painted alchemical manuscripts | PDIA reports no additional rights. Check each |
+| Furnace and Fugue (furnaceandfugue.org) | Scholarly edition of *Atalanta Fugiens*, with commentary | Use for research and meaning, take images from SHI or Wellcome |
+| Museum of Freemasonry, London (museumfreemasonry.org.uk, museumdata.uk) | Tracing boards incl. John Harris, aprons, jewels | Check per object |
+| Masonic Periodicals Online (masonicperiodicals.org) | 1800s Masonic magazines, adverts, period descriptions | Research source |
+| Scottish Rite Masonic Museum & Library online exhibitions | American tracing boards, aprons, charts | Check per object |
+| greatseal.com and US State Department Great Seal history | The Great Seal design records, 1776 to 1782 | Government records |
+| Library of Congress, National Archives | American seals, currency, early prints | Most US government works are public domain |
+| British Library digitised manuscripts | *Splendor Solis* and other illuminated manuscripts | Check per item |
+
+---
+
+## Starter list
+
+A first pass at the symbols, grouped into rough chapters. Each line names the strongest original artwork to chase. Everything here is **to verify**: dates, makers and attributions need confirming against primary sources before they go in the tracker as confirmed.
+
+### 1. The Craft (Freemasonry)
+- Square and compasses
+- The all-seeing eye in Masonic use (and how it differs from the Great Seal)
+- Tracing boards, first to third degree. John Harris designs from 1820, 1825 and 1849 (the 1849 "Emulation" boards became the standard in British and Commonwealth lodges)
+- Chequered floor (mosaic pavement)
+- Two pillars, Boaz and Jachin
+- The letter G
+- Beehive
+- Broken column, weeping virgin and Father Time (often credited to Jeremy Cross's 1819 chart, verify)
+- Acacia sprig
+- Skull and crossbones in Masonic use
+- Double-headed eagle (Scottish Rite, with older Byzantine roots)
+
+### 2. The Seal (nation and money)
+- Eye of Providence over the unfinished pyramid, Great Seal reverse, adopted 20 June 1782. Records show the eye came from the first committee (artist Pierre Du Simitière), the 13-step pyramid from William Barton, and Charles Thomson pulled it together. The makers said the pyramid meant "Strength and Duration". Masonic use of the eye became common later. This is a perfect test case for the layer 4 versus layer 5 split
+- The eagle, obverse of the Great Seal
+- The reverse on the US one-dollar bill (added 1935, verify)
+- Liberty, the torch and the Phrygian cap
+
+### 3. The Great Work (alchemy)
+- *Atalanta Fugiens*, Michael Maier, engraved by Matthäus Merian, 1618. 50 emblems, each with an image, a verse and a piece of music. Strong candidate for several spreads
+- *Splendor Solis* (1582), including the black sun
+- *Mutus Liber* (1677), the wordless book
+- *Rosarium Philosophorum* (1550): the rebis, the green lion eating the sun
+- Ouroboros (early versions in Greek alchemical manuscripts, verify which)
+- Sun and moon, king and queen
+- Heinrich Khunrath, *Amphitheatrum Sapientiae Aeternae* (1595/1609)
+- Robert Fludd's cosmic diagrams (1617 onwards)
+
+### 4. The Rose and the Cross (Rosicrucian)
+- *Secret Symbols of the Rosicrucians of the 16th and 17th Centuries*, published anonymously in Altona, 1785 to 1788. Large symbolic plates. Many have been reprinted (Hartmann 1888, Aries Press 1935)
+- The rose cross
+- The pelican feeding its young
+- The phoenix
+
+### 5. The Hidden Name (Kabbalah and Hermetic)
+- Tree of Life (sephirot), early printed versions and Athanasius Kircher's (1652)
+- John Dee's *Monas Hieroglyphica* (1564)
+- Seal of Solomon, hexagram
+- Pentagram and the microcosm man (Agrippa, 1533)
+- Albrecht Dürer, *Melencolia I* (1514), the magic square and the polyhedron
+- Tetragrammaton in a triangle
+
+### 6. The Mysteries (Egypt as Europe imagined it)
+- Obelisks
+- Eye of Horus versus the Eye of Providence (often mixed up)
+- Kircher's invented hieroglyph readings (*Oedipus Aegyptiacus*, 1652 to 1654)
+- Winged sun disc
+- Isis and the veil
+
+### 7. The Occult Revival (1800s to early 1900s)
+- Baphomet, Éliphas Lévi (1856)
+- Tarot: Etteilla's deck (about 1789) and the 1909 Rider deck drawn by Pamela Colman Smith
+- Caduceus and the rod of Asclepius (and why the caduceus ended up on so much medical branding)
+
+### 8. The Modern Mark (later, handle with care)
+Where old symbols turn up in modern logos, buildings and media. Most PHC-like content lives here, and so do most of the unproven claims. Do this chapter last, with the strictest sourcing, and only show original works we can legally reproduce.
+
+---
+
+## Research tasks (claim one by adding your name)
+
+| # | Task | Who | Status |
+|---|---|---|---|
+| R1 | Build the image tracker: one row per candidate artwork. Columns: symbol, artwork title, maker, commissioned by, date, source URL, institution, rights label, high-res available (y/n), date checked | | Not started |
+| R2 | Verify every "to verify" item in the starter list against primary or well-documented sources. Move confirmed facts into the tracker | | Not started |
+| R3 | Find the best public-domain scan for each of the first 20 symbols. Prefer Public Domain Mark or CC0 | | Not started |
+| R4 | Competitor check: Taschen catalogue, Thames & Hudson, Dover, Inner Traditions, plus anything published 2024 to 2026. Note format, page count, price | | Not started |
+| R5 | Rights check on the Hall and Knapp plates for Australia | | Not started |
+| R6 | Write 3 sample right-hand pages so Justin can judge the voice: Eye of Providence on the Great Seal, a John Harris tracing board, one *Atalanta Fugiens* emblem | Claude | Not started |
+| R7 | For each symbol, collect the makers' own words (layer 4): rituals, captions, official records, period descriptions | | Not started |
+
+Rules for this research: primary sources first. Link everything. If two sources disagree, record both. Never fill a gap from memory.
+
+---
+
+## Open questions for Justin
+
+- Size and feel: big coffee-table art book, or a smaller dense hardback (like Taschen's Bibliotheca Universalis size)?
+- Roughly how many symbols? 50 spreads is about a 120-page book with front matter. 100 is about 220.
+- Colour or black and white? A lot of the best material is black engravings, which suits the PHC look and is cheaper to print.
+- PHC look on the right-hand pages (void black, bone, gold labels), or let the art carry it on clean pages?
+- Working title. A few to react to: *Hiding in Plain Sight*, *The Record*, *Signs and Their Makers*.
+
+---
+
+## Log
+
+### 2026-11-30 · Claude
+- Captured the concept from Justin's brief. Did a first round of research: competitor check, image sources and rights, starter symbol list.
+- Next: R1 and R6 once Justin has had a look.
