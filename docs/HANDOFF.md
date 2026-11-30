@@ -8,13 +8,24 @@ Keep this list current. Remove a line when its PR is merged or closed.
 
 | What | Who | PR | Status |
 |---|---|---|---|
-| SEO pass: search titles, sitemap, robots.txt, share tags | Grokbot | #10 | Waiting on Justin's go |
+| SEO pass: search titles, sitemap, robots.txt, share tags | Grokbot, then Claude | #10 | Reviewed by Claude. Waiting on Justin's go |
 | Symbols book research brief (docs only) | Claude | #8 | Waiting on Justin's go |
 | 13px labels to 14px, faded text | Not started | | Archive reading type was done in #7. Check what's left |
 
 ## Log
 
 Newest at the top. One entry per piece of work: date, who, what changed, what's left.
+
+### 2026-11-30 · Grokbot, logged by Claude
+- PR #10, SEO pass. Every public page now has a title, description, canonical link and share tags (Open Graph and X). `robots.txt` allows everything and points at `sitemap.xml`. `/thanks` is `noindex` and left out of the sitemap.
+- `sitemap.xml` is written by hand. After adding a product or archive story, run `node scripts/sitemap.js` and commit the result. It is not part of the Netlify build. Hidden products are left out.
+- `/products/<slug>` still rewrites to `product.html`. A new edge function, `netlify/edge-functions/product-meta.js`, fills in that tee's title, description and share tags from `products.json`, so share previews show the right tee. Checkout and the webhook are untouched.
+- `/archive` is now the main address for the archive (no more redirect to `/archive.html`, which still works).
+- Old keyword tags with the retired "decoded" wording were removed from the archive pages.
+
+### 2026-11-30 · Claude
+- Reviewed PR #10. Preview checked: product pages get the right tags from the edge function, product, home and archive render on mobile with no errors, sitemap and robots load, and the sitemap script reproduces the committed sitemap.
+- Added `assets/brand/share-card.png` (1200x630, horse mark on void black) and switched every share tag that used the horse mark SVG to it. Social sites don't show SVG previews. Use this PNG for any page without its own photo.
 
 ### 2026-11-30 · Claude
 - Brought the open-work table up to date. #7 and #9 are merged, so the "Not merged" notes in the Grokbot entries below are now done.
