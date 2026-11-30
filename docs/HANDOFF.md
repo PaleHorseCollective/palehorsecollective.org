@@ -8,12 +8,17 @@ Keep this list current. Remove a line when its PR is merged or closed.
 
 | What | Who | PR | Status |
 |---|---|---|---|
-| Retired file wording, archive index, and customer-facing sweep | Grokbot | #7 | In review. Waiting on Justin's go. Do not merge |
-| robots.txt, sitemap, link-preview tags, 13px labels to 14px, faded text, archive text under 18px | Not started | | After the wording fix |
+| SEO pass: search titles, sitemap, robots.txt, share tags | Grokbot | #10 | Waiting on Justin's go |
+| Symbols book research brief (docs only) | Claude | #8 | Waiting on Justin's go |
+| 13px labels to 14px, faded text | Not started | | Archive reading type was done in #7. Check what's left |
 
 ## Log
 
 Newest at the top. One entry per piece of work: date, who, what changed, what's left.
+
+### 2026-11-30 · Claude
+- Brought the open-work table up to date. #7 and #9 are merged, so the "Not merged" notes in the Grokbot entries below are now done.
+- PR #8 only adds `docs/BOOK-SYMBOLS-001.md`. It doesn't touch this file, so it can't clash with other handoff updates.
 
 ### 2026-11-30 · Grokbot
 - Archive stories and the archive index now use the same reading type as About: 20px IM Fell, 1.65 line height, bone on black, about 68 characters a line. Mono labels are 14px and solid.
@@ -45,6 +50,9 @@ Newest at the top. One entry per piece of work: date, who, what changed, what's 
 - Set up Resend for order alerts. Account: palehorsecollective@proton.me. Domain `send.palehorsecollective.org` verified (Tokyo region). Cloudflare DNS now has a DKIM TXT, two `DNS only` CNAMEs (`rsend.send`, `send.send`) and `_dmarc` TXT `v=DMARC1; p=none;`. Don't edit or delete these.
 - Resend key "PHC site order alerts (send domain)": sending access, limited to that domain. Stored in Netlify as `ALERT_EMAIL_API_KEY` (Production and Deploy Previews). Never put it in the repo or chat.
 - PR #4: alerts now come from `Pale Horse Collective <orders@send.palehorsecollective.org>`. 23 of 23 tests pass.
+- Merged PR #4 (duplicate-order protection and failure alerts) and PR #5 (this file and `AGENTS.md`) on Justin's go. Live site, shop, About and the webhook checked after deploy.
+- Deleted the two unused Resend keys ("PHC site order alerts" and "Onboarding"). The only key left is "PHC site order alerts (send domain)". Don't create more without Justin asking.
+- Not yet tested end to end: a real alert only fires when a paid order fails, so the first one will be a live one. If an alert email ever doesn't arrive, check Resend's Logs page first.
 
 ### 2026-11-28 · Claude
 - Added this file and `AGENTS.md`.
