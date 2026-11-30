@@ -16,6 +16,10 @@ Keep this list current. Remove a line when its PR is merged or closed.
 Newest at the top. One entry per piece of work: date, who, what changed, what's left.
 
 ### 2026-11-30 · Grokbot
+- Archive stories and the archive index now use the same reading type as About: 20px IM Fell, 1.65 line height, bone on black, about 68 characters a line. Mono labels are 14px and solid.
+- Not merged.
+
+### 2026-11-30 · Grokbot
 - The contact heading is gone. The email sits only in the returns line, on About and on the product page, as a mailto link. Checkout error no longer points at an address.
 - Not merged.
 
