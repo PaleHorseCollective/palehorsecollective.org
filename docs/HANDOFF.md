@@ -15,6 +15,12 @@ Keep this list current. Remove a line when its PR is merged or closed.
 
 Newest at the top. One entry per piece of work: date, who, what changed, what's left.
 
+### 2026-11-30 · Grokbot
+- Removed doctrine.html. `/doctrine` and `/doctrine.html` redirect to `/about`. Nav and footer links to it are gone.
+- The owl story no longer links to the Signal Tower Tee. That tee's record stays the signal tower story.
+- About and the home section now stay on the symbols, the hold they have, and streetwear. No team, no place, almost no "we".
+- Not merged.
+
 ### 2026-11-29 · Grokbot
 - Archive index no longer shows file badges or a hardcoded entry count. The count comes from the 21 stories in archive.json. The top strip lists the live tees and prices from products.json.
 - Customer-facing pages: dropped the transmission signup line on the home page, the slogan in archive footers, and the old file references in story headers. About and doctrine were not rewritten.

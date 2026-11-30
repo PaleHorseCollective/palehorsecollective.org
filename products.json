@@ -3,10 +3,10 @@
     "announcement": "Free shipping on every order. Printed to order, ships in 10 to 14 days.",
     "heroImage": "/img/products/capstone-tee-1.webp",
     "heroAlt": "The Capstone Tee being worn",
-    "heroLine": "Graphic clothing drawn from the symbols hiding in plain sight.",
+    "heroLine": "Symbols that hold the eye, brought into streetwear.",
     "heroButton": "Shop the range",
     "shipping": "Free shipping on every order. Each piece is printed to order, so allow 10 to 14 days for it to reach you.",
-    "returns": "Because everything is printed to order, we can't take returns for change of mind. If your order arrives damaged or misprinted, email us within 30 days with a photo and we'll replace it.",
+    "returns": "Printed to order, so a change of mind is not returned. A damaged or misprinted piece, with a photo within 30 days, is replaced.",
     "contactEmail": "palehorsecollective@proton.me"
   },
   "products": [
@@ -45,7 +45,7 @@
         "Direct-to-garment print, centre chest",
         "Printed to order"
       ],
-      "story": "The unfinished pyramid has been on the back of the US one-dollar bill since 1935. It was first drawn for the Great Seal of the United States in 1782, with the floating capstone and the eye above it. We split it into an upright and an inverted triangle and put the eye between the two.",
+      "story": "The unfinished pyramid has been on the back of the US one-dollar bill since 1935. It was first drawn for the Great Seal of the United States in 1782, with the floating capstone and the eye above it. It is split into an upright and an inverted triangle, with the eye between the two.",
       "storyLink": "/archive/unfinished-pyramid.html",
       "printfulVariants": {
         "XS": 5244725100,

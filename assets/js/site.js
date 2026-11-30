@@ -121,7 +121,7 @@
         '<div class="wrap footer-grid">' +
           '<div class="footer-brand"><img src="' + MARK + '" alt="Pale Horse Collective">' +
           '<a class="logo" href="index.html">PHC<span class="sep">//</span>Pale Horse Collective</a>' +
-          "<p>Graphic clothing drawn from the symbols hiding in plain sight.</p></div>" +
+          "<p>Symbols that hold the eye, brought into streetwear.</p></div>" +
           '<div class="footer-col"><h2>Shop</h2><ul>' +
             '<li><a href="shop.html">Shop all</a></li>' +
             cats.map(function (c) { return '<li><a href="shop.html#' + catSlug(c) + '">' + esc(c) + "</a></li>"; }).join("") +
@@ -426,7 +426,7 @@
         .catch(function () {
           btn.textContent = label;
           btn.disabled = false;
-          msg.textContent = "Checkout didn't open. Try again, or email us and we'll sort it out.";
+          msg.textContent = "Checkout didn't open. Try again, or write to the contact address.";
           msg.classList.add("error");
         });
     });
