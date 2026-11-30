@@ -14,6 +14,12 @@
 
   // ---------- helpers ----------
 
+  function linkEmail(text) {
+    var email = "palehorsecollective@proton.me";
+    var i = String(text || "").indexOf(email);
+    if (i < 0) return esc(text);
+    return esc(text.slice(0, i)) + '<a href="mailto:' + email + '">' + email + "</a>" + esc(text.slice(i + email.length));
+  }
   function esc(v) {
     return String(v == null ? "" : v)
       .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
@@ -71,7 +77,10 @@
 
     var links = [{ href: "shop.html", label: "Shop all", key: "shop" }]
       .concat(cats.map(function (c) { return { href: "shop.html#" + catSlug(c), label: c, key: "cat-" + catSlug(c) }; }))
-      .concat([{ href: "about.html", label: "About", key: "about" }]);
+      .concat([
+        { href: "/archive.html", label: "Archive", key: "archive" },
+        { href: "about.html", label: "About", key: "about" }
+      ]);
 
     function navItems() {
       return links.map(function (l) {
@@ -83,7 +92,7 @@
     var newest = list.filter(function (p) { return p.isNew && p.status === "live"; })[0];
     var signal = newest
       ? '<a class="signal header-signal" href="' + productUrl(newest) + '" style="text-decoration:none">New: ' + esc(newest.name) + "</a>"
-      : '<span class="signal header-signal">Signal active</span>';
+      : '<span class="signal header-signal">Printed to order</span>';
 
     var header = document.getElementById("site-header");
     if (header) {
@@ -112,20 +121,18 @@
 
     var footer = document.getElementById("site-footer");
     if (footer) {
-      var email = data.site.contactEmail;
       footer.className = "site-footer";
       footer.innerHTML =
         '<div class="wrap footer-grid">' +
           '<div class="footer-brand"><img src="' + MARK + '" alt="Pale Horse Collective">' +
           '<a class="logo" href="index.html">PHC<span class="sep">//</span>Pale Horse Collective</a>' +
-          "<p>Graphic clothing drawn from the symbols hiding in plain sight.</p></div>" +
+          "<p>Symbols that hold the eye, brought into streetwear.</p></div>" +
           '<div class="footer-col"><h2>Shop</h2><ul>' +
             '<li><a href="shop.html">Shop all</a></li>' +
             cats.map(function (c) { return '<li><a href="shop.html#' + catSlug(c) + '">' + esc(c) + "</a></li>"; }).join("") +
           "</ul></div>" +
           '<div class="footer-col"><h2>Help</h2><ul>' +
             '<li><a href="about.html#shipping">Shipping and returns</a></li>' +
-            '<li><a href="mailto:' + esc(email) + '">' + esc(email) + "</a></li>" +
           "</ul></div>" +
           '<div class="footer-col"><h2>More</h2><ul>' +
             '<li><a href="about.html">About</a></li>' +
@@ -211,7 +218,7 @@
         .catch(function () {});
       input.value = "";
       note.classList.remove("error"); note.classList.add("ok");
-      note.textContent = "Channel open. You'll hear from us when something new goes up.";
+      note.textContent = "Noted. Word comes when the next symbol is printed.";
     });
   }
 
@@ -342,6 +349,7 @@
           '<h1 class="h1">' + esc(p.name) + "</h1>" +
           '<p class="price">' + money(p.price) + "<small>Free shipping</small></p>" +
           '<p class="lede">' + esc(p.blurb) + "</p>" +
+          (p.storyLink ? '<p><a class="text-link" href="' + esc(p.storyLink) + '">The record of this symbol</a></p>' : "") +
           '<form id="buy-form" novalidate>' +
             '<fieldset class="sizes"><legend>Size <span id="size-chosen"></span></legend><div class="size-row">' +
               p.sizes.map(function (s, i) {
@@ -360,7 +368,7 @@
             '<details><summary>Behind the design</summary><div class="acc-body"><p>' + esc(p.story) + "</p>" +
               (p.storyLink ? '<p><a class="text-link" href="' + esc(p.storyLink) + '">Read the full story</a></p>' : "") +
             "</div></details>" +
-            '<details><summary>Shipping and returns</summary><div class="acc-body"><p>' + esc(data.site.shipping) + "</p><p>" + esc(data.site.returns) + "</p></div></details>" +
+            '<details><summary>Shipping and returns</summary><div class="acc-body"><p>' + esc(data.site.shipping) + "</p><p>" + linkEmail(data.site.returns) + "</p></div></details>" +
           "</div>" +
         "</div>" +
       "</div>";
@@ -422,7 +430,7 @@
         .catch(function () {
           btn.textContent = label;
           btn.disabled = false;
-          msg.textContent = "Checkout didn't open. Try again, or email us and we'll sort it out.";
+          msg.textContent = "Checkout didn't open. Try again shortly.";
           msg.classList.add("error");
         });
     });
