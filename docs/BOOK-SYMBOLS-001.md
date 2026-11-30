@@ -4,7 +4,7 @@ STARTED: 2026-11-30
 OWNER: Justin (Creative Director). Research: Claude and Grokbot.
 STATUS: Concept and research. Nothing is being made or sold yet.
 
-This is a separate project from the clothing. It sits under Pale Horse Collective but doesn't change anything on the site.
+A separate product from the clothing, but built from the same artwork. It sits under Pale Horse Collective and doesn't change anything on the site yet.
 
 ---
 
@@ -21,7 +21,7 @@ That's the whole book. Page after page of that.
 
 Updated 2026-11-30: the first version of this doc had the original artwork on the left page. Justin changed it to PHC artwork so the book and the clothing come out of the same work.
 
-Why: Justin has looked for this book for years and never found it. There are plenty of books on the subject, but they're either walls of text, encyclopedias with small clip-art drawings, or written to push a point of view. Nobody has done the simple version: here's the actual artwork, here's what it says.
+Why: Justin has looked for this book for years and never found it. There are plenty of books on the subject, but they're either walls of text, encyclopedias with small clip-art drawings, or written to push a point of view. Nobody has done the simple version: here's the symbol, here's where it came from, here's what it says.
 
 The angle that makes it ours: every symbol was made by someone. An engraver, a painter, a committee. Often someone else told them what to draw. The artwork is saying something on purpose. The book shows the symbol in PHC style, points back to the original, and tells you who made it, who asked for it, and what they said it meant.
 
@@ -68,7 +68,7 @@ These come straight from the PHC doctrine and they matter even more in a book, b
 
 ## What's already out there (checked 2026-11-30)
 
-The gap is real but narrow. Plenty of books cover the subject. None does the simple spread format with the original artwork across all the traditions.
+The gap is real but narrow. Plenty of books cover the subject. None does a simple, consistent spread for each symbol across all the traditions, with its own artwork and the original credited.
 
 | Book | What it is | Why it's not this book |
 |---|---|---|
@@ -80,7 +80,7 @@ The gap is real but narrow. Plenty of books cover the subject. None does the sim
 | Adele Nozedar's encyclopedias (*Secret Signs and Symbols* etc.) | Big A to Z of symbols | Simple drawings, not original artworks. Covers everything from road signs to religion |
 | *The Mystery Traditions*, James Wasserman | Illustrated esoteric symbolism | Closer, but written from inside the occult tradition |
 
-Takeaway: our edge is the format (one artwork, one explanation, every time), neutral voice, design quality, and naming the makers. Grokbot: check Taschen's other titles and any 2024 to 2026 releases before we treat this as settled.
+Takeaway: our edge is the format (one artwork, one explanation, every time), our own artwork that also lives on the clothing, neutral voice, and naming the makers. Grokbot: check Taschen's other titles and any 2024 to 2026 releases before we treat this as settled.
 
 ---
 
@@ -188,12 +188,12 @@ Where old symbols turn up in modern logos, buildings and media. Most PHC-like co
 |---|---|---|---|
 | R1 | Build the image tracker: one row per candidate artwork. Columns: symbol, artwork title, maker, commissioned by, date, source URL, institution, rights label, high-res available (y/n), date checked | | Not started |
 | R2 | Verify every "to verify" item in the starter list against primary or well-documented sources. Move confirmed facts into the tracker | | Not started |
-| R3 | Find the best public-domain scan for each of the first 20 symbols. Prefer Public Domain Mark or CC0 | | Not started |
+| R3 | Find the best public-domain scan for each of the first 20 symbols, high-res enough for Justin to redraw from. Prefer Public Domain Mark or CC0 | | Not started |
 | R4 | Competitor check: Taschen catalogue, Thames & Hudson, Dover, Inner Traditions, plus anything published 2024 to 2026. Note format, page count, price | | Not started |
 | R5 | Rights check on the Hall and Knapp plates for Australia | | Not started |
 | R6 | Write 3 sample right-hand pages so Justin can judge the voice. Start with the two existing tees (The Capstone from the Great Seal, Signal Tower) plus one *Atalanta Fugiens* emblem | Claude | Not started |
-| R8 | For each candidate symbol, note whether it would work as a print (clear shape, reads at chest size, fits the PHC look). Justin makes the call | | Not started |
 | R7 | For each symbol, collect the makers' own words (layer 4): rituals, captions, official records, period descriptions | | Not started |
+| R8 | For each candidate symbol, note whether it would work as a print (clear shape, reads at chest size, fits the PHC look). Justin makes the call | | Not started |
 
 Rules for this research: primary sources first. Link everything. If two sources disagree, record both. Never fill a gap from memory.
 
