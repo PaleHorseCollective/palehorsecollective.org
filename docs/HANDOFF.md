@@ -17,6 +17,7 @@ Keep this list current. Remove a line when its PR is merged or closed.
 Newest at the top. One entry per piece of work: date, who, what changed, what's left.
 
 ### 2026-12-01 · Claude
+- Made two test TikTok reels in code (9:16, ~22s, old-film grit): The Capstone and The Owl. Format: Justin's artwork as the hook, a line-drawn explainer where each stroke plays a note, record facts (Capstone: Thomson 1782, dollar 1935. Owl: Athens c. 500 BC, Hegel 1820, Bohemian Club emblem "an owl perched on an empty skull" per an 1879 San Francisco directory, Greek €1 coin 2002), then the artwork or tee to finish. Left out the "tiny owl on the dollar bill" (not on the record). Justin sends artwork as PNGs from Photoshop.
 - New `docs/DIRECTION.md` replaces all old instructions and the doctrine. AGENTS.md now points to it. Read it before any work.
 - Rewrote The Unfinished Pyramid story to the new standard: who made it, what the makers said (Thomson 1782), what people read into it (Masonic, Hall, Cooper) labelled as readings, where it is now. Old SYM codes, Cooper/Maxwell "lineage" and the inversion section removed. The other four stories are next, same format.
 - Rewrote the About page so it isn't about the brand. Label "About", heading "In plain sight", then the symbols do the talking: what they are, that each was drawn and placed on purpose, and that here they're redrawn with their source. Shipping and returns unchanged. Description tags updated to match.
