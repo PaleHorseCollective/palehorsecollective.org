@@ -1,0 +1,156 @@
+/*
+  Reading type for the archive, matched to About (.prose / .lede).
+  IM Fell English, 20px body, 22px lead, 1.65 line height, bone on #0a0a08.
+  Mono labels are 14px and solid. No faded text.
+*/
+
+.db-body,
+.db-body p,
+.inst-body,
+.source-item-note,
+.entry-body,
+.source-desc,
+.ghost-line,
+.archive-note-text {
+  font-family: "IM Fell English", Georgia, serif;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 1.65;
+  color: #e8e0d0;
+  opacity: 1;
+  max-width: 68ch;
+}
+
+.doc-subtitle,
+.pull-quote p,
+.page-subtitle {
+  font-family: "IM Fell English", Georgia, serif;
+  font-style: italic;
+  font-size: 22px;
+  line-height: 1.65;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #e8e0d0;
+  opacity: 1;
+  max-width: 68ch;
+}
+
+.db-title {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 28px;
+  line-height: 1.2;
+  color: #e8e0d0;
+}
+
+.entry-title,
+.inst-name {
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-size: 24px;
+  line-height: 1.2;
+  color: #e8e0d0;
+}
+
+.entry-inversion {
+  font-family: "IM Fell English", Georgia, serif;
+  font-style: italic;
+  font-size: 20px;
+  line-height: 1.65;
+  letter-spacing: 0;
+  text-transform: none;
+  color: #e8e0d0;
+  opacity: 1;
+  max-width: 68ch;
+}
+
+.source-work {
+  font-family: "IM Fell English", Georgia, serif;
+  font-style: italic;
+  font-size: 18px;
+  line-height: 1.65;
+  color: #e8e0d0;
+  opacity: 1;
+}
+
+.nav-mark,
+.nav-links a,
+.nav-signal,
+.doc-breadcrumb,
+.doc-ref,
+.doc-meta-label,
+.doc-meta-value,
+.db-number,
+.db-label,
+.db-source,
+.sources-strip-label,
+.source-item-name,
+.source-item-work,
+.doc-nav-link,
+.footer-mark,
+.footer-links a,
+.acq-label,
+.acq-meta-item,
+.acq-btn,
+.mobile-nav-ref,
+.page-header-meta,
+.controls-label,
+.filter-btn,
+.search-input,
+.search-icon,
+.entry-count,
+.entry-ref,
+.entry-cat-badge,
+.entry-origin,
+.entry-tag,
+.entry-cta,
+.entry-pending,
+.entry-tee,
+.sources-label,
+.ghost-label,
+.strip-label,
+.strip-file-link,
+.strip-file-status,
+.strip-shop,
+.no-results,
+.mn-num,
+.mobile-nav-signal {
+  font-size: 14px;
+  line-height: 1.4;
+  opacity: 1;
+}
+
+.db-label,
+.doc-nav-link,
+.doc-nav-link.primary,
+.doc-breadcrumb a,
+.doc-breadcrumb a:hover,
+.footer-links a,
+.footer-links a:hover,
+.acq-btn,
+.acq-btn:hover,
+.source-desc,
+.page-header-meta,
+.page-header-meta .sep,
+.inst-body {
+  opacity: 1;
+}
+
+.db-label,
+.doc-nav-link.primary,
+.entry-origin,
+.sources-label,
+.sources-strip-label {
+  color: #b8960c;
+}
+
+.page-header-meta .sep { color: #b4aca0; }
+.footer-links a:hover,
+.doc-breadcrumb a:hover { color: #e8e0d0; }
+
+.reveal,
+.decode-block,
+.pull-quote,
+.acq-image,
+.acq-info {
+  opacity: 1;
+  transform: none;
+}

@@ -8,12 +8,43 @@ Keep this list current. Remove a line when its PR is merged or closed.
 
 | What | Who | PR | Status |
 |---|---|---|---|
-| Remove "Edition of 500", "Never reprinted", "Outer Court", "File 001" from archive pages | Not started | | Next up |
-| robots.txt, sitemap, link-preview tags, 13px labels to 14px, faded text, archive text under 18px | Not started | | After the wording fix |
+| SEO pass: search titles, sitemap, robots.txt, share tags | Grokbot | #10 | Waiting on Justin's go |
+| Symbols book research brief (docs only) | Claude | #8 | Waiting on Justin's go |
+| 13px labels to 14px, faded text | Not started | | Archive reading type was done in #7. Check what's left |
 
 ## Log
 
 Newest at the top. One entry per piece of work: date, who, what changed, what's left.
+
+### 2026-11-30 · Claude
+- Brought the open-work table up to date. #7 and #9 are merged, so the "Not merged" notes in the Grokbot entries below are now done.
+- PR #8 only adds `docs/BOOK-SYMBOLS-001.md`. It doesn't touch this file, so it can't clash with other handoff updates.
+
+### 2026-11-30 · Grokbot
+- Archive stories and the archive index now use the same reading type as About: 20px IM Fell, 1.65 line height, bone on black, about 68 characters a line. Mono labels are 14px and solid.
+- Not merged.
+
+### 2026-11-30 · Grokbot
+- The contact heading is gone. The email sits only in the returns line, on About and on the product page, as a mailto link. Checkout error no longer points at an address.
+- Not merged.
+
+### 2026-11-30 · Grokbot
+- Removed doctrine.html. `/doctrine` and `/doctrine.html` redirect to `/about`. Nav and footer links to it are gone.
+- The owl story no longer links to the Signal Tower Tee. That tee's record stays the signal tower story.
+- About and the home section now stay on the symbols, the hold they have, and streetwear. No team, no place, almost no "we".
+- Not merged.
+
+### 2026-11-29 · Grokbot
+- Archive index no longer shows file badges or a hardcoded entry count. The count comes from the 21 stories in archive.json. The top strip lists the live tees and prices from products.json.
+- Customer-facing pages: dropped the transmission signup line on the home page, the slogan in archive footers, and the old file references in story headers. About and doctrine were not rewritten.
+- Not merged.
+
+### 2026-11-29 · Grokbot
+- Archive story pages no longer use the retired file, edition, court, or archivist wording. Each page now ends with a shop strip: product name and price from products.json (AU$59), printed to order via Printful, and a Buy now link to that product.
+- Removed the unused Fund styles from doctrine.html. Doctrine wording is unchanged.
+- Left alone: archive.json still has FILE 001 and FILE 002, and the archive index still shows them. doctrine.html still says OUTER COURT ACCESS in the mobile menu, and "outer court" in the Sutton paragraph.
+- PR #4 is already merged. The open-work row for it was stale, so it is off this list.
+- Not merged. Justin checks the preview first.
 
 ### 2026-11-29 · Claude
 - Set up Resend for order alerts. Account: palehorsecollective@proton.me. Domain `send.palehorsecollective.org` verified (Tokyo region). Cloudflare DNS now has a DKIM TXT, two `DNS only` CNAMEs (`rsend.send`, `send.send`) and `_dmarc` TXT `v=DMARC1; p=none;`. Don't edit or delete these.

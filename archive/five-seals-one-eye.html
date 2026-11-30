@@ -312,8 +312,8 @@
   }
   .acq-info.visible { opacity: 1; transform: translateY(0); }
   .acq-label {
-    font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em;
-    text-transform: uppercase; color: var(--gold); opacity: 0.7;
+    font-family: var(--font-mono); font-size: 0.875rem; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--gold); opacity: 1;
   }
   .acq-title {
     font-family: var(--font-display); font-size: 1.8rem; font-weight: 700;
@@ -322,12 +322,12 @@
   }
   .acq-meta { display: flex; flex-direction: column; gap: 0.4rem; }
   .acq-meta-item {
-    font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em;
+    font-family: var(--font-mono); font-size: 0.875rem; letter-spacing: 0.12em;
     text-transform: uppercase; color: var(--bone-dim); opacity: 1;
   }
   .acq-btn {
     display: inline-block; align-self: flex-start; margin-top: 0.5rem;
-    font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em;
+    font-family: var(--font-mono); font-size: 0.875rem; letter-spacing: 0.12em;
     text-transform: uppercase; text-decoration: none;
     color: var(--void); background: var(--bone);
     padding: 1rem 2rem; transition: opacity 0.2s;
@@ -343,12 +343,12 @@
     border-bottom: 1px solid rgba(232,224,208,0.06);
   }
   .doc-nav-link {
-    font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em;
+    font-family: var(--font-mono); font-size: 0.875rem; letter-spacing: 0.12em;
     color: var(--bone-dim); text-transform: uppercase; text-decoration: none;
     opacity: 1; transition: opacity 0.2s;
   }
   .doc-nav-link:hover { opacity: 1; }
-  .doc-nav-link.primary { color: var(--gold); opacity: 0.7; }
+  .doc-nav-link.primary { color: var(--gold); opacity: 1; }
   .doc-nav-link.primary:hover { opacity: 1; }
 
   /* ─── FOOTER ─── */
@@ -369,11 +369,6 @@
     opacity: 1; transition: opacity 0.2s;
   }
   .footer-links a:hover { opacity: 0.8; }
-  .footer-doctrine {
-    font-family: var(--font-mono); font-size: 0.8125rem; letter-spacing: 0.12em;
-    color: var(--bone-dim); text-transform: uppercase; opacity: 1;
-    text-align: right; line-height: 1.8;
-  }
 
   /* ─── REVEAL ─── */
   .reveal {
@@ -400,10 +395,10 @@
     .doc-nav-strip { padding: 3rem 1.5rem; }
     footer { flex-direction: column; gap: 1.5rem; text-align: center; padding: 2rem 1.5rem; }
     .footer-links { flex-wrap: wrap; justify-content: center; }
-    .footer-doctrine { text-align: center; }
     .doc-meta-row { gap: 1.5rem; }
   }
 </style>
+<link rel="stylesheet" href="/assets/css/archive.css">
 </head>
 <body>
 
@@ -412,7 +407,6 @@
   <div class="mobile-nav-ref">PHC // ARCHIVE // CON-01 // FIVE SEALS. ONE EYE.</div>
   <ul class="mobile-nav-links">
     <li><a href="/shop">Shop</a></li>
-    <li><a href="/doctrine.html">Doctrine</a></li>
     <li><a href="/about">About</a></li>
     <li><a href="/archive.html">Archive</a></li>
   </ul>
@@ -423,14 +417,13 @@
   <a href="/" class="nav-mark">PHC <span>·</span> Pale Horse Collective</a>
   <ul class="nav-links">
     <li><a href="/shop">Shop</a></li>
-    <li><a href="/doctrine.html">Doctrine</a></li>
     <li><a href="/about">About</a></li>
     <li><a href="/archive.html" class="active">Archive</a></li>
   </ul>
   <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
     <span></span><span></span><span></span>
   </button>
-  <div class="nav-signal">Signal Active</div>
+  <div class="nav-signal">Live</div>
 </nav>
 
 <!-- ─── DOCUMENT HEADER ─── -->
@@ -438,13 +431,13 @@
   <div class="doc-breadcrumb">
     <a href="/archive.html">The Archive</a> &nbsp;/&nbsp; CON-01 &nbsp;/&nbsp; The Connection
   </div>
-  <div class="doc-ref">Archive Entry CON-01 // The Connection // Pattern Decode</div>
+  <div class="doc-ref">Archive Entry CON-01 // Five Seals. One Eye.</div>
   <h1 class="doc-title">Five Seals.<br>One Eye.</h1>
   <p class="doc-subtitle">Five institutions. No documented relationship. No shared century. One symbol: an eye, set above a triangle, appearing independently on the seals of the most powerful organisations in Western history. The symbol predates every one of them by four thousand years.</p>
   <div class="doc-meta-row">
     <div class="doc-meta-item">
       <span class="doc-meta-label">Archive Reference</span>
-      <span class="doc-meta-value">PHC-CON-01 // CON-ARCH-001</span>
+      <span class="doc-meta-value">CON-01</span>
     </div>
     <div class="doc-meta-item">
       <span class="doc-meta-label">Category</span>
@@ -452,7 +445,7 @@
     </div>
     <div class="doc-meta-item">
       <span class="doc-meta-label">Status</span>
-      <span class="doc-meta-value">Open // Reel 01 Decode</span>
+      <span class="doc-meta-value">Open</span>
     </div>
     <div class="doc-meta-item">
       <span class="doc-meta-label">Primary Sources</span>
@@ -563,9 +556,8 @@
         <p>The inversion of this decode is not the destruction of the symbol. It is the redistribution of what the symbol means — from a language readable only by initiates to a language readable by anyone who looks at it with the right frame.</p>
         <p>The eye above the triangle in its original Egyptian context was not a symbol of secrecy. It was a symbol of protection and divine authority, available to be read by any Egyptian who understood the religious context. The mystery school tradition took that public symbol and narrowed its reading to those within the initiated circle. The institutions that followed — the Vatican, the Masons, the East India Company, the American founding bodies — maintained that narrowing. The symbol remained in plain sight. The key to reading it was kept within the institution.</p>
         <p>PHC is the key made public. Not as a claim about what these institutions are planning, or whether a single coordinating intelligence controls them all. As a claim about the symbol itself: that it exists, that it appears exactly where the record says it does, that it carries a specific and documented history, and that anyone can now read it.</p>
-        <p>The garment carries the connection. The decode is this document. Together they complete the inversion: the symbol that marked initiates becomes the symbol worn by those who were never initiated, but who have seen the record and chosen to carry it anyway. The eye does not belong to the pyramid. It belongs to whoever is willing to open it.</p>
+        <p>The garment carries the connection. This page keeps the record of the symbol. The symbol that marked initiates becomes the symbol worn by those who were never initiated, but who have seen the record and chosen to carry it anyway. The eye does not belong to the pyramid. It belongs to whoever is willing to open it.</p>
       </div>
-      <div class="db-source">PHC Doctrine 01: The Pattern Is The Proof // PHC Doctrine 03: The Symbol Is The Confession // PHC Doctrine 07: Awareness Is The Counter-Operation // PHC Doctrine 09: Not Left. Not Right. Awake.</div>
     </div>
   </div>
 
@@ -600,20 +592,18 @@
   </div>
 </section>
 
-<!-- ─── ACQUISITION STRIP ─── -->
+<!-- ─── SHOP STRIP ─── -->
 <div class="acq-strip">
   <div class="acq-image reveal">
-    <img src="/img/products/capstone-tee-1.webp" alt="File 001 — The Capstone — Pale Horse Collective">
+    <img src="/img/products/capstone-tee-1.webp" alt="The Capstone Tee being worn, front view">
   </div>
   <div class="acq-info reveal">
-    <span class="acq-label">The Eye. Decoded. Made Wearable.</span>
-    <div class="acq-title">The Capstone<br>File 001</div>
+    <span class="acq-label">Printed to order via Printful</span>
+    <div class="acq-title">The Capstone Tee</div>
     <div class="acq-meta">
-      <span class="acq-meta-item">File 001 // Edition of 500</span>
-      <span class="acq-meta-item">Never reprinted</span>
-      <span class="acq-meta-item">AU$59 // Free shipping worldwide</span>
+      <span class="acq-meta-item">AU$59</span>
     </div>
-    <a href="/products/capstone-tee" class="acq-btn">Shop the Capstone Tee →</a>
+    <a href="/products/capstone-tee" class="acq-btn">Buy now</a>
   </div>
 </div>
 
@@ -628,12 +618,10 @@
   <div class="footer-mark">PHC <em>·</em> ARCHIVE <em>·</em> CON-01 <em>·</em> FIVE SEALS. ONE EYE. <em>·</em> THE CONNECTION</div>
   <ul class="footer-links">
     <li><a href="/shop">Shop</a></li>
-    <li><a href="/doctrine.html">Doctrine</a></li>
     <li><a href="/about">About</a></li>
     <li><a href="/archive.html">Archive</a></li>
     <li><a href="https://www.tiktok.com/@palehorsecollective" target="_blank" rel="noopener">TikTok</a></li>
   </ul>
-  <div class="footer-doctrine">Not left. Not right.<br>Awake.</div>
 </footer>
 
 <script>
