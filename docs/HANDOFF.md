@@ -17,9 +17,11 @@ Keep this list current. Remove a line when its PR is merged or closed.
 Newest at the top. One entry per piece of work: date, who, what changed, what's left.
 
 ### 2026-12-01 · Claude
+- New `docs/DIRECTION.md` replaces all old instructions and the doctrine. AGENTS.md now points to it. Read it before any work.
+- Rewrote The Unfinished Pyramid story to the new standard: who made it, what the makers said (Thomson 1782), what people read into it (Masonic, Hall, Cooper) labelled as readings, where it is now. Old SYM codes, Cooper/Maxwell "lineage" and the inversion section removed. The other four stories are next, same format.
 - Rewrote the About page so it isn't about the brand. Label "About", heading "In plain sight", then the symbols do the talking: what they are, that each was drawn and placed on purpose, and that here they're redrawn with their source. Shipping and returns unchanged. Description tags updated to match.
 - Justin's direction: the old doctrine is retired for good. Don't use the Desktop "Pale Horse Collective" folder or the old project docs as a reference. The repo and the live site are the source of truth.
-- Found: all five live archive stories and the 16 "coming" archive entries are doctrine-era (William Cooper citations, "inversion", Illuminati, political topics, and a "Rothschild Map" entry). Waiting on Justin before removing them.
+- Justin's call: keep the archive and its stories, drop the doctrine voice. Stories get rewritten facts-first. The 16 "coming" titles still need a look (several are political, and "The Rothschild Map" is an antisemitic trope).
 
 ### 2026-11-30 · Grokbot, logged by Claude
 - PR #10, SEO pass. Every public page now has a title, description, canonical link and share tags (Open Graph and X). `robots.txt` allows everything and points at `sitemap.xml`. `/thanks` is `noindex` and left out of the sitemap.
