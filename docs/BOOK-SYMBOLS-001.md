@@ -181,6 +181,24 @@ Where old symbols turn up in modern logos, buildings and media. Most PHC-like co
 
 ---
 
+## Print on demand costs (checked 2026-11-30)
+
+No minimum order. One copy printed per sale. Prices from Lulu's and Blurb's own calculators, one copy, shipped to Australia, before tax. USD converted at about 1.53.
+
+| Format | Printer | Print | Shipping to AU | Total |
+|---|---|---|---|---|
+| Magazine, A4, 40 pages, premium colour, saddle stitch, matte | Lulu | AU$19.26 | AU$12.49 (10 to 14 business days) | **AU$31.75** |
+| Magazine, 8.5×11 in, 40 pages, premium paper | Blurb | US$11.00 (US$7 for 20 pages + US$0.20 a page) | US$5.99 (about 12 business days) | **about AU$26** |
+| Hardcover, A4, 120 pages, premium colour, case wrap, matte | Lulu | AU$56.04 | AU$27.09 | **AU$83.13** |
+| Hardcover, 33×28 cm large landscape, 120 pages, premium paper | Blurb | about US$162 (US$78 + US$0.84 a page, assuming 20 pages in the base price) | US$42.99 | **about AU$310** |
+
+Notes:
+- Lulu's biggest photo book is A4 or US Letter. Blurb's 33×28 cm is the only true coffee-table size, and it's too expensive for print on demand.
+- Lulu has a print API, so book orders could go from our Stripe checkout straight to Lulu the same way tee orders go to Printful.
+- Order a proof from each before choosing.
+
+---
+
 ## Research tasks (claim one by adding your name)
 
 | # | Task | Who | Status |
