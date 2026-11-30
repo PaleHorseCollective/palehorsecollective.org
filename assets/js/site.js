@@ -14,6 +14,12 @@
 
   // ---------- helpers ----------
 
+  function linkEmail(text) {
+    var email = "palehorsecollective@proton.me";
+    var i = String(text || "").indexOf(email);
+    if (i < 0) return esc(text);
+    return esc(text.slice(0, i)) + '<a href="mailto:' + email + '">' + email + "</a>" + esc(text.slice(i + email.length));
+  }
   function esc(v) {
     return String(v == null ? "" : v)
       .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
@@ -115,7 +121,6 @@
 
     var footer = document.getElementById("site-footer");
     if (footer) {
-      var email = data.site.contactEmail;
       footer.className = "site-footer";
       footer.innerHTML =
         '<div class="wrap footer-grid">' +
@@ -128,7 +133,6 @@
           "</ul></div>" +
           '<div class="footer-col"><h2>Help</h2><ul>' +
             '<li><a href="about.html#shipping">Shipping and returns</a></li>' +
-            '<li><a href="mailto:' + esc(email) + '">' + esc(email) + "</a></li>" +
           "</ul></div>" +
           '<div class="footer-col"><h2>More</h2><ul>' +
             '<li><a href="about.html">About</a></li>' +
@@ -364,7 +368,7 @@
             '<details><summary>Behind the design</summary><div class="acc-body"><p>' + esc(p.story) + "</p>" +
               (p.storyLink ? '<p><a class="text-link" href="' + esc(p.storyLink) + '">Read the full story</a></p>' : "") +
             "</div></details>" +
-            '<details><summary>Shipping and returns</summary><div class="acc-body"><p>' + esc(data.site.shipping) + "</p><p>" + esc(data.site.returns) + "</p></div></details>" +
+            '<details><summary>Shipping and returns</summary><div class="acc-body"><p>' + esc(data.site.shipping) + "</p><p>" + linkEmail(data.site.returns) + "</p></div></details>" +
           "</div>" +
         "</div>" +
       "</div>";
@@ -426,7 +430,7 @@
         .catch(function () {
           btn.textContent = label;
           btn.disabled = false;
-          msg.textContent = "Checkout didn't open. Try again, or write to the contact address.";
+          msg.textContent = "Checkout didn't open. Try again shortly.";
           msg.classList.add("error");
         });
     });
