@@ -10,18 +10,30 @@ This is a separate project from the clothing. It sits under Pale Horse Collectiv
 
 ## The idea
 
-A book of the symbols themselves. Not PHC designs. The original artwork, as the people who made it drew it, engraved it or painted it.
+A book of the symbols, with one piece of PHC artwork per symbol. Justin redraws each one from its original source, the same way the tees are made. Each piece of artwork does two jobs: it's a page in the book and it can become a clothing print.
 
 Every symbol gets a spread:
 
-- **Left page:** the artwork. Full page, as close to the original source as we can get.
-- **Right page:** what it means, from what the record tells us.
+- **Left page:** Justin's artwork of the symbol. Full page.
+- **Right page:** what it means, from what the record tells us, plus a small image of the original it was drawn from and a "Derived from" credit.
 
 That's the whole book. Page after page of that.
 
+Updated 2026-11-30: the first version of this doc had the original artwork on the left page. Justin changed it to PHC artwork so the book and the clothing come out of the same work.
+
 Why: Justin has looked for this book for years and never found it. There are plenty of books on the subject, but they're either walls of text, encyclopedias with small clip-art drawings, or written to push a point of view. Nobody has done the simple version: here's the actual artwork, here's what it says.
 
-The angle that makes it ours: every symbol was made by someone. An engraver, a painter, a committee. Often someone else told them what to draw. The artwork is saying something on purpose. The book shows the work and tells you who made it, who asked for it, and what they said it meant.
+The angle that makes it ours: every symbol was made by someone. An engraver, a painter, a committee. Often someone else told them what to draw. The artwork is saying something on purpose. The book shows the symbol in PHC style, points back to the original, and tells you who made it, who asked for it, and what they said it meant.
+
+---
+
+## How the book and the shop connect
+
+- **One piece of artwork, two uses.** Every redraw is made at print resolution so it can go straight onto a tee.
+- **Same credit as the product pages.** The product page `story` field already does this: where the symbol comes from, then what we changed ("We split it into an upright and an inverted triangle..."). The book's "Derived from" line and the product story should match.
+- **Not every spread has to be a tee, and not every tee has to be in the book.** Justin picks which designs get printed.
+- **The book can grow one drop at a time.** Each new design adds a spread. The existing two tees (The Capstone, Signal Tower) are spreads one and two.
+- **Product pages can link to the book later**, and the book can say which designs are available as clothing.
 
 ---
 
@@ -30,7 +42,7 @@ The angle that makes it ours: every symbol was made by someone. An engraver, a p
 Same structure every time, so the book reads like a set:
 
 1. **Name.** What it's called. Other names in small type.
-2. **The artwork shown.** Title, maker, date, where it was published or where it hangs now.
+2. **Derived from.** A small image of the original, with its title, maker, date and where it was published or where it hangs now. Then one line on what we changed in our version.
 3. **Who made it.** The artist or engraver, and who commissioned or directed it, if known. If nobody knows, say so.
 4. **What the makers said it meant.** Their own words where they left any (a description, a ritual, a caption, an official record).
 5. **How it's been read since.** Later meanings, including the popular and fringe ones, clearly labelled as later readings and credited to whoever made them.
@@ -47,8 +59,9 @@ These come straight from the PHC doctrine and they matter even more in a book, b
 
 - **No speculation as fact.** Layer 4 (what the makers said) and layer 5 (how it's been read since) never blur together. If a claim is popular but unproven, it goes in layer 5 with who says it.
 - **Name the real maker.** The book is not built on one hidden group behind everything. Freemasons, alchemists, Rosicrucians, churches, governments and companies all made symbols, often borrowing from each other. Showing who actually made each one is the interesting part. Where a symbol is claimed by a group (13 families, Illuminati and so on), we report the claim and what the record does or doesn't show.
-- **Original artwork only.** No PHC redraws on the art page. If we have to redraw something because no usable original exists, it's marked as a redraw.
-- **Every image must be cleared.** See "Image rights" below. No image goes in without a source and a rights note in the tracker.
+- **Redraw from public domain sources only.** Redrawing a 1618 engraving or an 1849 tracing board is fine, and the new artwork is ours. Redrawing a modern logo or recent artwork is still copying, so the modern chapter needs extra care.
+- **Always credit the source.** Every redraw names what it was derived from, in the book and on the product page.
+- **Every image must be cleared.** That covers the small original shown on the right-hand page too. See "Image rights" below. No image goes in without a source and a rights note in the tracker.
 - **Not political.** Same as the brand.
 
 ---
@@ -178,7 +191,8 @@ Where old symbols turn up in modern logos, buildings and media. Most PHC-like co
 | R3 | Find the best public-domain scan for each of the first 20 symbols. Prefer Public Domain Mark or CC0 | | Not started |
 | R4 | Competitor check: Taschen catalogue, Thames & Hudson, Dover, Inner Traditions, plus anything published 2024 to 2026. Note format, page count, price | | Not started |
 | R5 | Rights check on the Hall and Knapp plates for Australia | | Not started |
-| R6 | Write 3 sample right-hand pages so Justin can judge the voice: Eye of Providence on the Great Seal, a John Harris tracing board, one *Atalanta Fugiens* emblem | Claude | Not started |
+| R6 | Write 3 sample right-hand pages so Justin can judge the voice. Start with the two existing tees (The Capstone from the Great Seal, Signal Tower) plus one *Atalanta Fugiens* emblem | Claude | Not started |
+| R8 | For each candidate symbol, note whether it would work as a print (clear shape, reads at chest size, fits the PHC look). Justin makes the call | | Not started |
 | R7 | For each symbol, collect the makers' own words (layer 4): rituals, captions, official records, period descriptions | | Not started |
 
 Rules for this research: primary sources first. Link everything. If two sources disagree, record both. Never fill a gap from memory.
@@ -191,11 +205,15 @@ Rules for this research: primary sources first. Link everything. If two sources 
 - Roughly how many symbols? 50 spreads is about a 120-page book with front matter. 100 is about 220.
 - Colour or black and white? A lot of the best material is black engravings, which suits the PHC look and is cheaper to print.
 - PHC look on the right-hand pages (void black, bone, gold labels), or let the art carry it on clean pages?
+- Which symbols do you want to draw first? Ideally ones that are both strong book spreads and strong tees.
 - Working title. A few to react to: *Hiding in Plain Sight*, *The Record*, *Signs and Their Makers*.
 
 ---
 
 ## Log
+
+### 2026-11-30 (later) · Claude
+- Justin's call: the left page is PHC artwork redrawn from the original, and each piece can also become a clothing print. The original is shown small on the right-hand page with a "Derived from" credit, same as the product pages. Updated the idea, rules and tasks (added R8).
 
 ### 2026-11-30 · Claude
 - Captured the concept from Justin's brief. Did a first round of research: competitor check, image sources and rights, starter symbol list.
