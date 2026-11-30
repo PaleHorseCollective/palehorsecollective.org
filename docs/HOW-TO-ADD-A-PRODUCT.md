@@ -1,6 +1,6 @@
 # How to add a new design
 
-You only touch two things: your photos and `products.json`. Every page (home, shop, category pages, product page, menu, footer) updates itself.
+You touch your photos, `products.json`, and the sitemap. Every page (home, shop, category pages, product page, menu, footer) updates itself. The product page title and description come from the name and the blurb.
 
 ## 1. Export your photos
 
@@ -60,7 +60,17 @@ What each field does:
 
 Watch the commas: every product block ends with `},` except the last one in the list.
 
-## 4. Push to GitHub
+The product page title is the product name. The meta description is the blurb. You do not edit `product.html` for that. `/products/<slug>` is still the same template. An edge function reads products.json and writes the title, description and share tags into the HTML for that address.
+
+## 4. Add the page to the sitemap
+
+```bash
+node scripts/sitemap.js
+```
+
+That rewrites `sitemap.xml`. Commit it with the product. Hidden products are left out. A new archive story is picked up the same way, from `decodeUrl` in `archive.json`.
+
+## 5. Push to GitHub
 
 Netlify deploys it. Done.
 

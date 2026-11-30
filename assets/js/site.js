@@ -7,6 +7,7 @@
   "use strict";
 
   var LIVE = /palehorsecollective\.org$/.test(location.hostname);
+  var SITE = "https://palehorsecollective.org";
   var FORM_URL = "https://docs.google.com/forms/u/0/d/e/1FAIpQLScbL0a4nv4ue-dwSqw80OGy2jozCfvxrfasKMJL2U6TApn6ag/formResponse";
   var FORM_FIELD = "entry.565332746";
   var TIKTOK = "https://www.tiktok.com/@palehorsecollective";
@@ -59,6 +60,25 @@
   function imgTag(src, alt, cls, label, extra) {
     var c = (cls || "") + (isGraphic(src) ? " contain" : "");
     return '<img src="' + esc(src) + '" alt="' + esc(alt) + '" class="' + c.trim() + '" loading="lazy" decoding="async" data-fallback data-label="' + esc(label || "") + '"' + (extra || "") + ">";
+  }
+
+  function setMeta(attr, key, value) {
+    var el = document.querySelector("meta[" + attr + '="' + key + '"]');
+    if (el) el.setAttribute("content", value);
+  }
+
+  function setPageMeta(title, description, url, image) {
+    document.title = title;
+    setMeta("name", "description", description);
+    setMeta("property", "og:title", title);
+    setMeta("property", "og:description", description);
+    setMeta("property", "og:url", url);
+    setMeta("property", "og:image", image);
+    setMeta("name", "twitter:title", title);
+    setMeta("name", "twitter:description", description);
+    setMeta("name", "twitter:image", image);
+    var canon = document.querySelector('link[rel="canonical"]');
+    if (canon) canon.setAttribute("href", url);
   }
 
   function loadProducts() {
@@ -318,12 +338,18 @@
     if (!p) {
       root.innerHTML = '<div class="page-head"><h1 class="h1">Product not found</h1>' +
         '<p>This one may have been taken down. <a class="text-link" href="shop.html">See everything in the shop</a>.</p></div>';
+      setPageMeta(
+        "Product not found | Pale Horse Collective",
+        "This one may have been taken down.",
+        SITE + "/shop",
+        SITE + "/assets/brand/horse-mark.svg"
+      );
       return;
     }
 
-    document.title = p.name + " | Pale Horse Collective";
-    var meta = document.querySelector('meta[name="description"]');
-    if (meta) meta.setAttribute("content", p.name + ". " + p.blurb);
+    var imagePath = (p.images[0] && p.images[0].src) || "/assets/brand/horse-mark.svg";
+    var image = imagePath.indexOf("http") === 0 ? imagePath : SITE + imagePath;
+    setPageMeta(p.name + " | Pale Horse Collective", p.blurb, SITE + "/products/" + p.slug, image);
 
     var buyable = p.status === "live";
     var btnLabel = p.status === "sold-out" ? "Sold out" : p.status === "coming-soon" ? "Coming soon" : "Buy now";
