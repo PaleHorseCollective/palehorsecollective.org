@@ -20,6 +20,12 @@ img/products/          product photos and design files (name them <slug>-1.webp,
 archive.html           the archive (stories behind the designs), reads archive.json
 archive/               full write-ups for each symbol
 
+robots.txt             allows the whole site and points at the sitemap
+sitemap.xml            the public page list. Regenerate it with scripts/sitemap.js
+scripts/sitemap.js     writes sitemap.xml from the pages, archive.json and products.json
+netlify/edge-functions/product-meta.js
+                       fills the product page title and share tags from products.json
+
 netlify/functions/     checkout (Stripe) and order sending (Printful). Both read products.json
 _redirects             clean URLs, plus old links (001, files, transmissions) pointing to the new pages
 docs/                  how-to guides
@@ -27,7 +33,7 @@ docs/                  how-to guides
 
 ## Adding a product
 
-See [docs/HOW-TO-ADD-A-PRODUCT.md](docs/HOW-TO-ADD-A-PRODUCT.md). Short version: drop photos in `img/products/`, add one block to `products.json`, push.
+See [docs/HOW-TO-ADD-A-PRODUCT.md](docs/HOW-TO-ADD-A-PRODUCT.md). Short version: drop photos in `img/products/`, add one block to `products.json`, run `node scripts/sitemap.js`, and push. The product page title and description come from the product name and blurb. `/thanks` stays out of the sitemap and out of search results.
 
 ## Checking it before it goes live
 

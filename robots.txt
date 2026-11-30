@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://palehorsecollective.org/sitemap.xml

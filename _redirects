@@ -13,8 +13,8 @@
 /collective       /about                      301!
 /collective.html  /about                      301!
 
-# Still live, just no longer in the main menu
-/archive          /archive.html               301
+# /archive is the canonical address. Netlify serves archive.html there.
+# /archive.html still works. Its canonical link points at /archive.
 
 # Doctrine page removed. Old addresses go to About.
 /doctrine         /about                      301!
