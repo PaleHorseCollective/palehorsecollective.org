@@ -11,6 +11,8 @@ A separate product from the clothing, but built from the same artwork. It sits u
 
 ## The idea
 
+**In one line: a book of ancient symbols and why they still hold power today.**
+
 A book of the symbols, with one piece of PHC artwork per symbol. Justin redraws each one from its original source, the same way the tees are made. Each piece of artwork does two jobs: it's a page in the book and it can become a clothing print.
 
 Every symbol gets a spread:
@@ -22,9 +24,9 @@ That's the whole book. Page after page of that.
 
 Updated 2026-11-30: the first version of this doc had the original artwork on the left page. Justin changed it to PHC artwork so the book and the clothing come out of the same work.
 
-Why: Justin has looked for this book for years and never found it. There are plenty of books on the subject, but they're either walls of text, encyclopedias with small clip-art drawings, or written to push a point of view. Nobody has done the simple version: here's the symbol, here's where it came from, here's what it says.
+Why: Justin has looked for this book for years and never found it. In his words: he wished he had the symbols all in one book, with what they mean and how they still carry weight today. Looking at the old artwork was fascinating because you knew there was something behind it. There are plenty of books on the subject, but they're either walls of text, encyclopedias with small clip-art drawings, or written to push a point of view. Nobody has done this version: here's the symbol, here's where it came from, here's what it says, and here's why it still has a hold on us.
 
-The angle that makes it ours: every symbol was made by someone. An engraver, a painter, a committee. Often someone else told them what to draw. The artwork is saying something on purpose. The book shows the symbol in PHC style, points back to the original, and tells you who made it, who asked for it, and what they said it meant.
+The angle that makes it ours: every symbol was made by someone. An engraver, a painter, a committee. Often someone else told them what to draw. The artwork is saying something on purpose. The book shows the symbol in PHC style, points back to the original, and tells you who made it, who asked for it, and what they said it meant. Then it closes on why the symbol still has a hold on people now: where it still turns up and why it still works. Most books stop at the history. This one ends in the present.
 
 ---
 
@@ -47,10 +49,10 @@ Same structure every time, so the book reads like a set:
 3. **Who made it.** The artist or engraver, and who commissioned or directed it, if known. If nobody knows, say so.
 4. **What the makers said it meant.** Their own words where they left any (a description, a ritual, a caption, an official record).
 5. **What people think it means now.** The other readings and theories, popular and fringe. Lay them out, say who's behind them, and let the reader make up their own mind.
-6. **Where else you'll see it.** Buildings, money, logos, other artworks.
+6. **Why it still holds power.** The closing part of every page, and the reason the book exists. Where you'll still see it today (money, buildings, logos, films, fashion) and why it still works on people: the shape, the history it carries, the mystery around it. Facts first: where it actually appears and who put it there. Any "why it works" reading is labelled as a reading.
 7. **Sources.** Short list. Primary first.
 
-Rough length: 250 to 400 words. Plain and easy to read.
+Rough length: 300 to 450 words. Plain and easy to read.
 
 ---
 
@@ -65,9 +67,9 @@ Keep it simple. This is meant to be fun.
 
 ---
 
-## What's already out there (checked 2026-11-30)
+## What's already out there (checked 2026-11-30, updated later the same day)
 
-The gap is real but narrow. Plenty of books cover the subject. None does a simple, consistent spread for each symbol across all the traditions, with its own artwork and the original credited.
+The gap is real but narrow, and it's narrower than it first looked. Books on symbols from the past to the present do exist, including some that cover modern logos and money. None does one consistent spread per symbol with its own original artwork, the original source credited, the makers named, and a neutral read on the theories. That combination is the gap, not the topic.
 
 | Book | What it is | Why it's not this book |
 |---|---|---|
@@ -78,8 +80,12 @@ The gap is real but narrow. Plenty of books cover the subject. None does a simpl
 | *The Arcana of Freemasonry*, Albert Churchward (Dover) | Masonic symbolism | Masonic only, old theory-heavy text |
 | Adele Nozedar's encyclopedias (*Secret Signs and Symbols* etc.) | Big A to Z of symbols | Simple drawings, not original artworks. Covers everything from road signs to religion |
 | *The Mystery Traditions*, James Wasserman | Illustrated esoteric symbolism | Closer, but written from inside the occult tradition |
+| *The Hidden Language of Symbols*, Matthew Wilson (art historian, sold through the V&A shop) | Traces symbols from their original purpose to their modern meaning, from cave art to logos and emojis | **Closest to the "still holds power" idea.** But it's world art history (falcons, dogs, the phoenix), organised by theme, using existing artworks. Not the esoteric, hidden-in-plain-sight set, no original artwork, no per-symbol spread |
+| *The Book of Primal Signs*, Nigel Pennick (Destiny Books, 2nd ed. 2014, 240 pages) | Glyphs from prehistory to today, including John Dee's monad, the peace sign and runic logos | Covers ancient to modern, but written from inside the folk magic and Western Mystery tradition. Text-led, small glyph drawings |
+| *Symbols: Their History, Meaning & Evolution*, Adele Nozedar (Arcturus, Aug 2025, 160 pages) | Over 130 symbols, full colour, includes a Masonic section | Recent and nicely made. Broad and world-wide, short entries, stock illustrations |
+| *Signs & Symbols: An Encyclopaedia of Origins & Sacred Concepts*, Madonna Gauding (Godsfield, June 2025, 160 pages) | Every symbol illustrated, with its use in art, magic and myth | Spiritual guide angle, encyclopedia format |
 
-Takeaway: our edge is the format (one artwork, one explanation, every time), our own artwork that also lives on the clothing, neutral voice, and naming the makers. Grokbot: check Taschen's other titles and any 2024 to 2026 releases before we treat this as settled.
+Takeaway: our edge is the format (one artwork, one explanation, every time), our own artwork that also lives on the clothing, a neutral voice, naming the makers, and ending every page on why the symbol still works today. Keep the focus on the Western hidden-in-plain-sight set (seals, money, Masonic, alchemy, Rosicrucian, occult revival) rather than every symbol from every culture. That's where the other books are thin, and it's where PHC already lives. Still to check (R4): Taschen's other titles and Thames & Hudson.
 
 ---
 
@@ -94,6 +100,18 @@ This is the part that decides whether the book can exist, so it gets sorted earl
 - Track every image: source URL, institution, rights label, date checked.
 
 Claude isn't a lawyer. Before printing, a quick check with someone who knows Australian copyright is worth it.
+
+---
+
+## The source library
+
+One place for everything we find, so nothing is researched twice and every fact can be traced back. Three lists:
+
+1. **Artworks:** every candidate original image. Symbol, title, maker, commissioned by, date, institution, link, rights label, high-res (y/n), date checked.
+2. **Primary sources:** the makers' own words and records. Committee reports, ritual books, captions, period magazines. What it says, where it's held, link.
+3. **Reference books and sites:** the secondary material (the books above, scholarly editions, museum essays) and what each is good for.
+
+Each fact on a right-hand page should point back to a row here. Where it lives is an open question below.
 
 ---
 
@@ -203,10 +221,10 @@ Notes:
 
 | # | Task | Who | Status |
 |---|---|---|---|
-| R1 | Build the image tracker: one row per candidate artwork. Columns: symbol, artwork title, maker, commissioned by, date, source URL, institution, rights label, high-res available (y/n), date checked | | Not started |
+| R1 | Set up the source library (see above) and fill it from what's already in this doc | | Not started. Waiting on where it lives |
 | R2 | Verify every "to verify" item in the starter list against primary or well-documented sources. Move confirmed facts into the tracker | | Not started |
 | R3 | Find the best public-domain scan for each of the first 20 symbols, high-res enough for Justin to redraw from. Prefer Public Domain Mark or CC0 | | Not started |
-| R4 | Competitor check: Taschen catalogue, Thames & Hudson, Dover, Inner Traditions, plus anything published 2024 to 2026. Note format, page count, price | | Not started |
+| R4 | Competitor check: Taschen catalogue, Thames & Hudson, Dover, Inner Traditions. 2025 releases and the Wilson and Pennick books are now in the table above. Note format, page count, price | | Started |
 | R5 | Rights check on the Hall and Knapp plates for Australia | | Not started |
 | R6 | Write 3 sample right-hand pages so Justin can judge the voice. Start with the two existing tees (The Capstone from the Great Seal, Signal Tower) plus one *Atalanta Fugiens* emblem | Claude | Not started |
 | R7 | For each symbol, collect the makers' own words: rituals, captions, official records, period descriptions | | Not started |
@@ -223,11 +241,17 @@ Rules for this research: primary sources first. Link everything. If two sources 
 - Colour or black and white? A lot of the best material is black engravings, which suits the PHC look and is cheaper to print.
 - PHC look on the right-hand pages (void black, bone, gold labels), or let the art carry it on clean pages?
 - Which symbols do you want to draw first? Ideally ones that are both strong book spreads and strong tees.
-- Working title. A few to react to: *Hiding in Plain Sight*, *The Record*, *Signs and Their Makers*.
+- Working title. A few to react to: *Hiding in Plain Sight*, *Still Watching*, *The Hold*, *Signs and Their Makers*. Subtitle along the lines of "Ancient symbols and why they still hold power".
+- Where should the source library live? Options: a shared spreadsheet (easiest for you to browse and add to), or files in the GitHub repo (Grokbot can read and add to those too). Both bots working from one place is the point.
 
 ---
 
 ## Log
+
+### 2026-11-30 (evening) · Claude
+- Justin's call: the book is "ancient symbols and why they still hold power today". The present-day pull is now the closing part of every right-hand page (section 6), not a footnote. Page length nudged up to 300 to 450 words.
+- Competitor check found books closer than expected: Matthew Wilson's *The Hidden Language of Symbols* (origins to modern meanings), Pennick's *Book of Primal Signs*, and two 2025 encyclopedias (Nozedar, Gauding). The gap is the format and artwork, not the topic. Takeaway updated.
+- Added the source library section (artworks, primary sources, reference books). R1 now means setting that up.
 
 ### 2026-11-30 (afternoon) · Claude
 - Justin's call: the book doesn't follow the old PHC doctrine. Rules cut down to: facts where we can, and where it's unclear, lay it out and let the reader decide. Don't refer back to the doctrine docs for this project.
