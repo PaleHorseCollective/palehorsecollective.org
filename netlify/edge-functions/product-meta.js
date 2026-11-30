@@ -71,7 +71,7 @@ export default async (request, context) => {
 
   const imagePath = product.images && product.images[0] && product.images[0].src
     ? product.images[0].src
-    : "/assets/brand/horse-mark.svg";
+    : "/assets/brand/share-card.png";
   const image = imagePath.startsWith("http") ? imagePath : ORIGIN + imagePath;
   const pageUrl = ORIGIN + "/products/" + product.slug;
   const title = product.name + " | Pale Horse Collective";

@@ -342,12 +342,12 @@
         "Product not found | Pale Horse Collective",
         "This one may have been taken down.",
         SITE + "/shop",
-        SITE + "/assets/brand/horse-mark.svg"
+        SITE + "/assets/brand/share-card.png"
       );
       return;
     }
 
-    var imagePath = (p.images[0] && p.images[0].src) || "/assets/brand/horse-mark.svg";
+    var imagePath = (p.images[0] && p.images[0].src) || "/assets/brand/share-card.png";
     var image = imagePath.indexOf("http") === 0 ? imagePath : SITE + imagePath;
     setPageMeta(p.name + " | Pale Horse Collective", p.blurb, SITE + "/products/" + p.slug, image);
 
