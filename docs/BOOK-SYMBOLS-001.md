@@ -3,6 +3,7 @@ FILE REF: BOOK-SYMBOLS-001
 STARTED: 2026-11-30
 OWNER: Justin (Creative Director). Research: Claude and Grokbot.
 STATUS: Concept and research. Nothing is being made or sold yet.
+Note: this project doesn't follow the old PHC doctrine. The rules below are the only ones.
 
 A separate product from the clothing, but built from the same artwork. It sits under Pale Horse Collective and doesn't change anything on the site yet.
 
@@ -45,24 +46,22 @@ Same structure every time, so the book reads like a set:
 2. **Derived from.** A small image of the original, with its title, maker, date and where it was published or where it hangs now. Then one line on what we changed in our version.
 3. **Who made it.** The artist or engraver, and who commissioned or directed it, if known. If nobody knows, say so.
 4. **What the makers said it meant.** Their own words where they left any (a description, a ritual, a caption, an official record).
-5. **How it's been read since.** Later meanings, including the popular and fringe ones, clearly labelled as later readings and credited to whoever made them.
+5. **What people think it means now.** The other readings and theories, popular and fringe. Lay them out, say who's behind them, and let the reader make up their own mind.
 6. **Where else you'll see it.** Buildings, money, logos, other artworks.
 7. **Sources.** Short list. Primary first.
 
-Rough length: 250 to 400 words. Plain, calm, no exclamation marks. Same voice as the brand.
+Rough length: 250 to 400 words. Plain and easy to read.
 
 ---
 
 ## Rules
 
-These come straight from the PHC doctrine and they matter even more in a book, because a book can't be quietly edited later.
+Keep it simple. This is meant to be fun.
 
-- **No speculation as fact.** Layer 4 (what the makers said) and layer 5 (how it's been read since) never blur together. If a claim is popular but unproven, it goes in layer 5 with who says it.
-- **Name the real maker.** The book is not built on one hidden group behind everything. Freemasons, alchemists, Rosicrucians, churches, governments and companies all made symbols, often borrowing from each other. Showing who actually made each one is the interesting part. Where a symbol is claimed by a group (13 families, Illuminati and so on), we report the claim and what the record does or doesn't show.
-- **Redraw from public domain sources only.** Redrawing a 1618 engraving or an 1849 tracing board is fine, and the new artwork is ours. Redrawing a modern logo or recent artwork is still copying, so the modern chapter needs extra care.
-- **Always credit the source.** Every redraw names what it was derived from, in the book and on the product page.
-- **Every image must be cleared.** That covers the small original shown on the right-hand page too. See "Image rights" below. No image goes in without a source and a rights note in the tracker.
-- **Not political.** Same as the brand.
+- **Facts where we can.** Who made it, when, what they said it meant.
+- **Where it's not clear, lay it out and let the reader decide.** Show the theories and who's behind them, then leave it there.
+- **Redraw from old, public domain sources.** A 1618 engraving or an 1849 tracing board is fine, and the new artwork is ours. A modern logo is still someone else's.
+- **Credit the source.** Every redraw says what it was derived from.
 
 ---
 
@@ -136,7 +135,7 @@ A first pass at the symbols, grouped into rough chapters. Each line names the st
 - Double-headed eagle (Scottish Rite, with older Byzantine roots)
 
 ### 2. The Seal (nation and money)
-- Eye of Providence over the unfinished pyramid, Great Seal reverse, adopted 20 June 1782. Records show the eye came from the first committee (artist Pierre Du Simitière), the 13-step pyramid from William Barton, and Charles Thomson pulled it together. The makers said the pyramid meant "Strength and Duration". Masonic use of the eye became common later. This is a perfect test case for the layer 4 versus layer 5 split
+- Eye of Providence over the unfinished pyramid, Great Seal reverse, adopted 20 June 1782. Records show the eye came from the first committee (artist Pierre Du Simitière), the 13-step pyramid from William Barton, and Charles Thomson pulled it together. The makers said the pyramid meant "Strength and Duration". Masonic use of the eye became common later. A good one for showing what the makers said next to what people say now
 - The eagle, obverse of the Great Seal
 - The reverse on the US one-dollar bill (added 1935, verify)
 - Liberty, the torch and the Phrygian cap
@@ -192,7 +191,7 @@ Where old symbols turn up in modern logos, buildings and media. Most PHC-like co
 | R4 | Competitor check: Taschen catalogue, Thames & Hudson, Dover, Inner Traditions, plus anything published 2024 to 2026. Note format, page count, price | | Not started |
 | R5 | Rights check on the Hall and Knapp plates for Australia | | Not started |
 | R6 | Write 3 sample right-hand pages so Justin can judge the voice. Start with the two existing tees (The Capstone from the Great Seal, Signal Tower) plus one *Atalanta Fugiens* emblem | Claude | Not started |
-| R7 | For each symbol, collect the makers' own words (layer 4): rituals, captions, official records, period descriptions | | Not started |
+| R7 | For each symbol, collect the makers' own words: rituals, captions, official records, period descriptions | | Not started |
 | R8 | For each candidate symbol, note whether it would work as a print (clear shape, reads at chest size, fits the PHC look). Justin makes the call | | Not started |
 
 Rules for this research: primary sources first. Link everything. If two sources disagree, record both. Never fill a gap from memory.
@@ -211,6 +210,9 @@ Rules for this research: primary sources first. Link everything. If two sources 
 ---
 
 ## Log
+
+### 2026-11-30 (afternoon) · Claude
+- Justin's call: the book doesn't follow the old PHC doctrine. Rules cut down to: facts where we can, and where it's unclear, lay it out and let the reader decide. Don't refer back to the doctrine docs for this project.
 
 ### 2026-11-30 (later) · Claude
 - Justin's call: the left page is PHC artwork redrawn from the original, and each piece can also become a clothing print. The original is shown small on the right-hand page with a "Derived from" credit, same as the product pages. Updated the idea, rules and tasks (added R8).
