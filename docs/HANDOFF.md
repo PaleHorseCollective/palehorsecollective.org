@@ -16,6 +16,11 @@ Keep this list current. Remove a line when its PR is merged or closed.
 
 Newest at the top. One entry per piece of work: date, who, what changed, what's left.
 
+### 2026-12-01 · Claude
+- Rewrote the About page so it isn't about the brand. Label "About", heading "In plain sight", then the symbols do the talking: what they are, that each was drawn and placed on purpose, and that here they're redrawn with their source. Shipping and returns unchanged. Description tags updated to match.
+- Justin's direction: the old doctrine is retired for good. Don't use the Desktop "Pale Horse Collective" folder or the old project docs as a reference. The repo and the live site are the source of truth.
+- Found: all five live archive stories and the 16 "coming" archive entries are doctrine-era (William Cooper citations, "inversion", Illuminati, political topics, and a "Rothschild Map" entry). Waiting on Justin before removing them.
+
 ### 2026-11-30 · Grokbot, logged by Claude
 - PR #10, SEO pass. Every public page now has a title, description, canonical link and share tags (Open Graph and X). `robots.txt` allows everything and points at `sitemap.xml`. `/thanks` is `noindex` and left out of the sitemap.
 - `sitemap.xml` is written by hand. After adding a product or archive story, run `node scripts/sitemap.js` and commit the result. It is not part of the Netlify build. Hidden products are left out.
