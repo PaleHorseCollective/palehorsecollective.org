@@ -146,7 +146,7 @@
         '<div class="wrap footer-grid">' +
           '<div class="footer-brand"><img src="' + MARK + '" alt="Pale Horse Collective">' +
           '<a class="logo" href="index.html">PHC<span class="sep">//</span>Pale Horse Collective</a>' +
-          "<p>Symbols that hold the eye, brought into streetwear.</p></div>" +
+          "<p>Symbols you've seen your whole life, redrawn for the street.</p></div>" +
           '<div class="footer-col"><h2>Shop</h2><ul>' +
             '<li><a href="shop.html">Shop all</a></li>' +
             cats.map(function (c) { return '<li><a href="shop.html#' + catSlug(c) + '">' + esc(c) + "</a></li>"; }).join("") +

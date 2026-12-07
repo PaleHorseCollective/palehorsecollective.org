@@ -19,6 +19,7 @@ Newest at the top. One entry per piece of work: date, who, what changed, what's 
 ### 2026-12-06 · Claude
 - New About copy from Justin, added to PR #11: "You've seen these symbols your whole life. You just weren't looking. / Once you notice one, you start noticing all of them. / We find them, look into where they came from, and redraw them for the street." Heading stays "In plain sight". The earlier lede (eye, tower, owl) and the "Look closer" link are gone. Description and share tags use the first line.
 - Home page "about" section now matches: label "About", heading "In plain sight", the first two lines of the new copy, link "About". Home description and share tags: "Symbols you've seen your whole life, redrawn for the street."
+- Same line replaces the old "Symbols that hold the eye" tagline in the home hero (`products.json` heroLine), the footer on every page (`assets/js/site.js`) and the shop page description. Prices untouched.
 
 ### 2026-12-01 · Claude
 - Made two test TikTok reels in code (9:16, ~22s, old-film grit): The Capstone and The Owl. Format: Justin's artwork as the hook, a line-drawn explainer where each stroke plays a note, record facts (Capstone: Thomson 1782, dollar 1935. Owl: Athens c. 500 BC, Hegel 1820, Bohemian Club emblem "an owl perched on an empty skull" per an 1879 San Francisco directory, Greek €1 coin 2002), then the artwork or tee to finish. Left out the "tiny owl on the dollar bill" (not on the record). Justin sends artwork as PNGs from Photoshop.
